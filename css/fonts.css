@@ -1,0 +1,98 @@
+/* =========================================
+   USTAZ ALEMI - LOCAL FONT SYSTEM
+   ========================================= */
+
+/* 1. Cormorant - Heading font */
+
+@font-face {
+    font-family: "Cormorant";
+    src: url("../fonts/NotoSans/Cormorant/Cormorant-VariableFont_wght.woff2") format("woff2");
+    font-style: normal;
+    font-weight: 300 700;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Cormorant";
+    src: url("../fonts/NotoSans/Cormorant/Cormorant-Italic-VariableFont_wght.woff2") format("woff2");
+    font-style: italic;
+    font-weight: 300 700;
+    font-display: swap;
+}
+
+
+/* 2. Montserrat - Main text font */
+
+@font-face {
+    font-family: "Montserrat";
+    src: url("../fonts/NotoSans/Montserrat/Montserrat-VariableFont_wght.woff2") format("woff2");
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Montserrat";
+    src: url("../fonts/NotoSans/Montserrat/Montserrat-Italic-VariableFont_wght.woff2") format("woff2");
+    font-style: italic;
+    font-weight: 100 900;
+    font-display: swap;
+}
+
+
+/* 3. Noto Serif - Alternative heading font */
+
+@font-face {
+    font-family: "Noto Serif";
+    src: url("../fonts/NotoSans/Noto_Serif/NotoSerif-VariableFont_wdth,wght.woff2") format("woff2");
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Noto Serif";
+    src: url("../fonts/NotoSans/Noto_Serif/NotoSerif-Italic-VariableFont_wdth,wght.woff2") format("woff2");
+    font-style: italic;
+    font-weight: 100 900;
+    font-display: swap;
+}
+
+
+/* 4. Noto Sans - Alternative text font */
+
+@font-face {
+    font-family: "Noto Sans";
+    src: url("../fonts/NotoSans/Noto_Sans/NotoSans-VariableFont_wdth,wght.woff2") format("woff2");
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Noto Sans";
+    src: url("../fonts/NotoSans/Noto_Sans/NotoSans-Italic-VariableFont_wdth,wght.woff2") format("woff2");
+    font-style: italic;
+    font-weight: 100 900;
+    font-display: swap;
+}
+
+
+/* 5. Global font variables */
+
+:root {
+    --font-heading: "Cormorant", "Noto Serif", Georgia, serif;
+
+    --font-body: "Montserrat", "Noto Sans", Arial, sans-serif;
+
+    --font-heading-alt: "Noto Serif", Georgia, serif;
+
+    --font-body-alt: "Noto Sans", Arial, sans-serif;
+
+    --font-weight-regular: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+}
+
+/* END OF LOCAL FONT SYSTEM */

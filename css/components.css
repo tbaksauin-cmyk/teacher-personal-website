@@ -1,0 +1,771 @@
+/* =========================================
+   USTAZ ALEMI
+   COMPONENT SYSTEM
+   Version: 1.0
+   ========================================= */
+
+
+/* 01. PRIMARY BUTTON SYSTEM */
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: var(--space-2);
+
+    min-height: var(--button-min-height);
+    min-width: var(--button-min-width);
+
+    padding:
+        var(--button-padding-y)
+        var(--button-padding-x);
+
+    border: 1px solid transparent;
+    border-radius: var(--button-radius);
+
+    font-family: var(--font-body);
+    font-size: var(--button-font-size);
+    font-weight: var(--button-font-weight);
+    line-height: 1.5;
+
+    text-align: center;
+    text-decoration: none;
+
+    background: var(--color-surface);
+    color: var(--color-foreground);
+
+    cursor: pointer;
+}
+
+.button:hover {
+    text-decoration: none;
+}
+
+.button-primary {
+    background: var(--color-accent);
+    color: var(--color-on-accent);
+
+    border-color: var(--color-accent);
+
+    box-shadow: var(--shadow-sm);
+}
+
+.button-secondary {
+    background: transparent;
+    color: var(--color-accent);
+
+    border-color: var(--color-accent);
+}
+
+.button-outline {
+    background: transparent;
+    color: var(--color-foreground);
+
+    border-color: var(--color-border);
+}
+
+.button-text {
+    padding-inline: var(--space-2);
+
+    background: transparent;
+    color: var(--color-accent);
+
+    border-color: transparent;
+}
+
+.button:disabled,
+.button[aria-disabled="true"] {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+
+/* 02. ICON BUTTONS */
+
+.icon-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 44px;
+    height: 44px;
+
+    flex-shrink: 0;
+
+    padding: var(--space-2);
+
+    background: rgba(255, 255, 255, 0.06);
+    color: var(--color-gold);
+
+    border: 1px solid rgba(212, 175, 55, 0.35);
+    border-radius: var(--radius-sm);
+
+    cursor: pointer;
+}
+
+.icon-button svg {
+    width: 22px;
+    height: 22px;
+
+    pointer-events: none;
+}
+
+.icon-button:focus-visible {
+    outline: 3px solid var(--color-gold);
+    outline-offset: 3px;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+@media (max-width: 767px) {
+
+    .menu-toggle:not([hidden]) {
+        display: inline-flex;
+    }
+
+}
+
+
+/* 03. LIQUID GLASS HEADER */
+
+.site-header {
+    background: var(--color-primary);
+}
+
+@supports (
+    (backdrop-filter: blur(12px)) or
+    (-webkit-backdrop-filter: blur(12px))
+) {
+
+    .site-header {
+        background: var(--glass-dark-background);
+
+        -webkit-backdrop-filter:
+            blur(var(--glass-blur))
+            saturate(var(--glass-saturation));
+
+        backdrop-filter:
+            blur(var(--glass-blur))
+            saturate(var(--glass-saturation));
+    }
+
+}
+
+.brand:hover {
+    text-decoration: none;
+}
+
+.brand:focus-visible {
+    outline-color: var(--color-gold);
+}
+
+
+/* 04. NAVIGATION COMPONENTS */
+
+.nav-link,
+.nav-group > summary {
+    border-radius: var(--radius-sm);
+}
+
+.nav-link:focus-visible,
+.nav-group > summary:focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 2px;
+}
+
+.nav-link.is-active,
+.nav-link[aria-current="location"],
+.nav-group[open] > summary {
+    background: rgba(212, 175, 55, 0.12);
+    color: var(--color-gold);
+}
+
+.dropdown-menu {
+    background: var(--color-card);
+
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+
+    box-shadow: var(--shadow-lg);
+}
+
+.dropdown-menu a {
+    border-radius: var(--radius-sm);
+
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-medium);
+
+    text-decoration: none;
+}
+
+.dropdown-menu a.is-active,
+.dropdown-menu a[aria-current="location"] {
+    background: var(--color-surface);
+    color: var(--color-accent);
+}
+
+
+/* 05. DIRECTION CARDS */
+
+.direction-card {
+    position: relative;
+
+    background: var(--color-card);
+    color: var(--color-foreground);
+
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+
+    box-shadow: var(--shadow-sm);
+}
+
+.direction-card::after {
+    content: "";
+
+    position: absolute;
+
+    right: 24px;
+    top: 32px;
+
+    width: 10px;
+    height: 10px;
+
+    border-top: 2px solid var(--color-accent);
+    border-right: 2px solid var(--color-accent);
+
+    transform: rotate(45deg);
+}
+
+.direction-card .card-number {
+    color: var(--color-accent);
+}
+
+.direction-card h3 {
+    margin-bottom: var(--space-3);
+
+    color: var(--color-foreground);
+
+    font-size: var(--font-size-xl);
+}
+
+.direction-card p {
+    margin-bottom: 0;
+
+    color: var(--color-muted-foreground);
+
+    font-size: var(--font-size-sm);
+    line-height: var(--line-height-relaxed);
+}
+
+.direction-card:hover {
+    text-decoration: none;
+}
+
+
+/* 06. RESOURCE CARDS */
+
+.resource-card {
+    background: var(--color-card);
+    color: var(--color-card-foreground);
+
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+
+    box-shadow: var(--shadow-sm);
+}
+
+.resource-card h3 {
+    color: var(--color-foreground);
+
+    font-family: var(--font-heading);
+    font-weight: var(--font-weight-bold);
+}
+
+.resource-card > p {
+    color: var(--color-muted-foreground);
+}
+
+.resource-card > a {
+    display: inline-flex;
+    align-items: center;
+
+    min-height: 44px;
+
+    color: var(--color-accent);
+
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-semibold);
+}
+
+.resource-card > a::after {
+    content: "";
+
+    width: 7px;
+    height: 7px;
+
+    margin-left: var(--space-2);
+
+    border-top: 1.5px solid currentColor;
+    border-right: 1.5px solid currentColor;
+
+    transform: rotate(45deg);
+}
+
+
+/* 07. CONTENT PANELS */
+
+.content-panel {
+    background: var(--color-card);
+    color: var(--color-foreground);
+
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+
+    box-shadow: var(--shadow-sm);
+}
+
+.content-panel h3 {
+    color: var(--color-accent);
+}
+
+
+/* 08. AUTHOR PHOTO COMPONENT */
+
+.author-photo-placeholder {
+    position: relative;
+
+    background: var(--color-surface);
+
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+
+    box-shadow: var(--shadow-md);
+}
+
+.author-photo-placeholder::before {
+    content: "";
+
+    position: absolute;
+
+    inset: 12px;
+
+    border: 1px solid rgba(161, 98, 7, 0.25);
+    border-radius: var(--radius-lg);
+
+    pointer-events: none;
+}
+
+.author-photo-placeholder p {
+    margin: 0;
+
+    font-size: var(--font-size-sm);
+}
+
+.author-photo {
+    border: 1px solid var(--color-border);
+
+    box-shadow: var(--shadow-md);
+}
+
+
+/* 09. SECTION DECORATION */
+
+.section-heading .eyebrow {
+    color: var(--color-accent);
+}
+
+.section-heading h2::after {
+    content: "";
+
+    display: block;
+
+    width: 48px;
+    height: 2px;
+
+    margin-top: var(--space-4);
+
+    background: var(--color-accent);
+}
+
+.directions-section .section-heading h2::after {
+    margin-inline: auto;
+}
+
+
+/* 10. EMPTY STATE COMPONENT */
+
+.empty-state {
+    background: var(--color-surface);
+
+    border: 1px dashed var(--color-border);
+    border-radius: var(--radius-sm);
+
+    color: var(--color-muted-foreground);
+
+    line-height: var(--line-height-relaxed);
+}
+
+
+/* 11. VIDEO COMPONENT */
+
+.video-placeholder {
+    border: 1px solid var(--color-gold);
+
+    box-shadow: var(--shadow-md);
+}
+
+.video-placeholder h3 {
+    font-family: var(--font-heading);
+
+    letter-spacing: 0.04em;
+}
+
+.video-placeholder p {
+    color: var(--color-on-primary);
+}
+
+.video-wrapper video {
+    background: #000000;
+
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+}
+
+
+/* 12. SEARCH DIALOG */
+
+.search-dialog {
+    padding: clamp(16px, 4vw, 32px);
+
+    background: var(--color-card);
+    color: var(--color-foreground);
+
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+
+    box-shadow: var(--shadow-lg);
+}
+
+.search-dialog::backdrop {
+    background: rgba(12, 10, 9, 0.65);
+}
+
+.search-dialog-header h2 {
+    font-size: var(--font-size-2xl);
+}
+
+.search-dialog input[type="search"] {
+    min-height: 52px;
+
+    padding: var(--space-3) var(--space-4);
+
+    background: var(--color-background);
+
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+}
+
+.search-dialog input[type="search"]:focus {
+    border-color: var(--color-accent);
+}
+
+.search-dialog label {
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-semibold);
+}
+
+.search-result {
+    display: block;
+
+    min-height: 44px;
+
+    padding: var(--space-4);
+
+    background: var(--color-surface);
+
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+
+    color: var(--color-foreground);
+
+    text-decoration: none;
+}
+
+.search-result h3 {
+    margin-bottom: var(--space-2);
+
+    font-size: var(--font-size-lg);
+}
+
+.search-result p {
+    margin-bottom: 0;
+
+    color: var(--color-muted-foreground);
+
+    font-size: var(--font-size-sm);
+}
+
+.search-result-count {
+    color: var(--color-muted-foreground);
+
+    font-size: var(--font-size-sm);
+}
+
+
+/* 13. BACK TO TOP BUTTON */
+
+.back-to-top {
+    background: var(--color-primary);
+    color: var(--color-gold);
+
+    border: 1px solid var(--color-gold);
+    border-radius: var(--radius-full);
+
+    box-shadow: var(--shadow-md);
+
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-semibold);
+
+    text-decoration: none;
+}
+
+.back-to-top:hover {
+    text-decoration: none;
+}
+
+.back-to-top:focus-visible {
+    outline-color: var(--color-accent);
+}
+
+
+/* 14. FOOTER COMPONENTS */
+
+.footer-brand p,
+.footer-author p,
+.footer-bottom p {
+    color: var(--color-on-primary);
+}
+
+.footer-links a {
+    border-radius: var(--radius-xs);
+
+    font-size: var(--font-size-sm);
+}
+
+.footer-links a:focus-visible {
+    outline-color: var(--color-gold);
+}
+
+
+/* 15. STATUS BADGES */
+
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+
+    gap: var(--space-1);
+
+    width: fit-content;
+
+    padding: var(--space-1) var(--space-3);
+
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-full);
+
+    background: var(--color-surface);
+    color: var(--color-foreground);
+
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-weight-semibold);
+}
+
+.status-success {
+    color: var(--color-success);
+}
+
+.status-warning {
+    color: var(--color-warning);
+}
+
+.status-error {
+    color: var(--color-destructive);
+}
+
+
+/* 16. MATERIAL COMPONENTS */
+
+.material-card {
+    display: flex;
+    flex-direction: column;
+
+    gap: var(--space-3);
+
+    padding: var(--space-6);
+
+    background: var(--color-card);
+
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+
+    box-shadow: var(--shadow-sm);
+}
+
+.material-meta {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: var(--space-2);
+
+    color: var(--color-muted-foreground);
+
+    font-size: var(--font-size-sm);
+}
+
+.material-actions {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: var(--space-2);
+
+    margin-top: auto;
+}
+
+
+/* 17. FILTER COMPONENTS */
+
+.filter-panel {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(min(100%, 180px), 1fr));
+
+    gap: var(--space-4);
+
+    padding: var(--space-6);
+
+    background: var(--color-card);
+
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+}
+
+.filter-field label {
+    display: block;
+
+    margin-bottom: var(--space-2);
+
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-semibold);
+}
+
+
+/* 18. POINTER INTERACTIONS */
+
+@media (hover: hover) and (pointer: fine) {
+
+    .button-primary:hover {
+        background: var(--color-gold-dark);
+        color: #FFFFFF;
+        border-color: var(--color-gold-dark);
+    }
+
+    .button-secondary:hover {
+        background: var(--color-accent);
+        color: var(--color-on-accent);
+    }
+
+    .button-outline:hover,
+    .button-text:hover {
+        background: var(--color-surface-hover);
+    }
+
+    .icon-button:hover {
+        background: rgba(212, 175, 55, 0.15);
+        border-color: var(--color-gold);
+    }
+
+    .nav-link:hover,
+    .nav-group > summary:hover {
+        background: rgba(212, 175, 55, 0.10);
+        color: var(--color-gold);
+        text-decoration: none;
+    }
+
+    .dropdown-menu a:hover {
+        background: var(--color-surface);
+        color: var(--color-accent);
+    }
+
+    .direction-card:hover {
+        border-color: var(--color-accent);
+        box-shadow: var(--shadow-md);
+    }
+
+    .search-result:hover {
+        border-color: var(--color-accent);
+        text-decoration: none;
+    }
+
+    .back-to-top:hover {
+        background: var(--color-gold);
+        color: #1C1917;
+    }
+
+    .footer-links a:hover {
+        color: var(--color-gold);
+    }
+
+}
+
+
+/* 19. SMALL SCREEN COMPONENTS */
+
+@media (max-width: 767px) {
+
+    .direction-card,
+    .resource-card,
+    .material-card {
+        padding: var(--space-5);
+    }
+
+    .direction-card {
+        min-height: 150px;
+    }
+
+    .search-dialog {
+        border-radius: var(--radius-md);
+    }
+
+    .material-actions > .button {
+        flex: 1 1 auto;
+    }
+
+    .video-placeholder {
+        padding: var(--space-4);
+    }
+
+}
+
+
+/* 20. FORCED COLOR ACCESSIBILITY */
+
+@media (forced-colors: active) {
+
+    .button,
+    .icon-button,
+    .direction-card,
+    .resource-card,
+    .content-panel,
+    .search-result,
+    .back-to-top {
+        border: 1px solid ButtonText;
+    }
+
+}
+
+
+/* END OF COMPONENT SYSTEM */

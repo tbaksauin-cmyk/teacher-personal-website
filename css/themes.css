@@ -1,0 +1,601 @@
+/* =========================================
+   USTAZ ALEMI
+   LIGHT AND DARK THEME SYSTEM
+   Version: 1.0
+   ========================================= */
+
+
+/* 01. LIGHT THEME */
+
+:root,
+html[data-theme="light"] {
+
+    color-scheme: light;
+
+    --color-primary: #1C1917;
+    --color-on-primary: #FFFFFF;
+
+    --color-secondary: #44403C;
+    --color-on-secondary: #FFFFFF;
+
+    --color-accent: #A16207;
+    --color-on-accent: #FFFFFF;
+
+    --color-gold: #D4AF37;
+    --color-gold-light: #F2D675;
+    --color-gold-dark: #854D0E;
+
+    --color-background: #FAFAF9;
+    --color-foreground: #0C0A09;
+
+    --color-card: #FFFFFF;
+    --color-card-foreground: #0C0A09;
+
+    --color-muted: #E8ECF0;
+    --color-muted-foreground: #475569;
+
+    --color-border: #D6D3D1;
+
+    --color-surface: #F5F5F4;
+    --color-surface-hover: #E7E5E4;
+
+    --color-success: #166534;
+    --color-warning: #92400E;
+    --color-info: #1D4ED8;
+
+    --color-destructive: #DC2626;
+    --color-on-destructive: #FFFFFF;
+
+    --color-ring: #1C1917;
+
+    --glass-background:
+        rgba(250, 250, 249, 0.88);
+
+    --glass-dark-background:
+        rgba(28, 25, 23, 0.92);
+
+    --glass-border:
+        rgba(255, 255, 255, 0.25);
+
+    --shadow-sm:
+        0 2px 8px rgba(28, 25, 23, 0.06);
+
+    --shadow-md:
+        0 8px 24px rgba(28, 25, 23, 0.08);
+
+    --shadow-lg:
+        0 16px 48px rgba(28, 25, 23, 0.12);
+
+}
+
+
+/* 02. DARK THEME */
+
+html[data-theme="dark"] {
+
+    color-scheme: dark;
+
+    --color-primary: #1C1917;
+    --color-on-primary: #FAFAF9;
+
+    --color-secondary: #292524;
+    --color-on-secondary: #FAFAF9;
+
+    --color-accent: #D4AF37;
+    --color-on-accent: #1C1917;
+
+    --color-gold: #D4AF37;
+    --color-gold-light: #F2D675;
+    --color-gold-dark: #B89428;
+
+    --color-background: #121212;
+    --color-foreground: #FAFAF9;
+
+    --color-card: #292524;
+    --color-card-foreground: #FAFAF9;
+
+    --color-muted: #302E2C;
+    --color-muted-foreground: #D6D3D1;
+
+    --color-border: #57534E;
+
+    --color-surface: #1C1917;
+    --color-surface-hover: #44403C;
+
+    --color-success: #86EFAC;
+    --color-warning: #FCD34D;
+    --color-info: #93C5FD;
+
+    --color-destructive: #FCA5A5;
+    --color-on-destructive: #1C1917;
+
+    --color-ring: #D4AF37;
+
+    --glass-background:
+        rgba(41, 37, 36, 0.90);
+
+    --glass-dark-background:
+        rgba(28, 25, 23, 0.95);
+
+    --glass-border:
+        rgba(212, 175, 55, 0.20);
+
+    --shadow-sm:
+        0 2px 8px rgba(0, 0, 0, 0.20);
+
+    --shadow-md:
+        0 8px 24px rgba(0, 0, 0, 0.28);
+
+    --shadow-lg:
+        0 16px 48px rgba(0, 0, 0, 0.35);
+
+    --shadow-gold:
+        0 8px 24px rgba(212, 175, 55, 0.08);
+
+}
+
+
+/* 03. GLOBAL THEME APPLICATION */
+
+body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: var(--color-foreground);
+}
+
+.gold-text,
+.eyebrow {
+    color: var(--color-accent);
+}
+
+.text-muted {
+    color: var(--color-muted-foreground);
+}
+
+
+/* 04. HEADER THEME */
+
+.site-header {
+    color: var(--color-on-primary);
+}
+
+.brand {
+    color: var(--color-gold);
+}
+
+.brand-text span {
+    color: var(--color-on-primary);
+}
+
+html[data-theme="dark"] .site-header {
+    border-bottom-color: var(--color-gold);
+}
+
+
+/* 05. HERO SECTION */
+
+html[data-theme="dark"] .hero-section {
+    background: var(--color-background);
+}
+
+html[data-theme="dark"] .hero-author {
+    color: var(--color-gold);
+}
+
+html[data-theme="dark"] .hero-school {
+    color: var(--color-muted-foreground);
+}
+
+html[data-theme="dark"] .hero-description {
+    color: var(--color-muted-foreground);
+}
+
+
+/* 06. BUTTON THEMES */
+
+html[data-theme="dark"] .button-primary {
+    background: var(--color-gold);
+    color: #1C1917;
+
+    border-color: var(--color-gold);
+}
+
+html[data-theme="dark"] .button-secondary {
+    background: transparent;
+    color: var(--color-gold);
+
+    border-color: var(--color-gold);
+}
+
+html[data-theme="dark"] .button-outline {
+    color: var(--color-foreground);
+
+    border-color: var(--color-border);
+}
+
+html[data-theme="dark"] .button-text {
+    color: var(--color-gold);
+}
+
+
+/* 07. DARK BUTTON HOVER STATES */
+
+@media (hover: hover) and (pointer: fine) {
+
+    html[data-theme="dark"] .button-primary:hover {
+        background: var(--color-gold-light);
+        color: #1C1917;
+
+        border-color: var(--color-gold-light);
+    }
+
+    html[data-theme="dark"] .button-secondary:hover {
+        background: var(--color-gold);
+        color: #1C1917;
+    }
+
+    html[data-theme="dark"] .button-outline:hover,
+    html[data-theme="dark"] .button-text:hover {
+        background: var(--color-surface-hover);
+    }
+
+}
+
+
+/* 08. CARD THEMES */
+
+html[data-theme="dark"] .direction-card,
+html[data-theme="dark"] .resource-card,
+html[data-theme="dark"] .material-card,
+html[data-theme="dark"] .content-panel {
+
+    background: var(--color-card);
+    color: var(--color-card-foreground);
+
+    border-color: var(--color-border);
+
+}
+
+html[data-theme="dark"] .direction-card h3,
+html[data-theme="dark"] .resource-card h3 {
+    color: var(--color-foreground);
+}
+
+html[data-theme="dark"] .direction-card p,
+html[data-theme="dark"] .resource-card p {
+    color: var(--color-muted-foreground);
+}
+
+html[data-theme="dark"] .card-number,
+html[data-theme="dark"] .content-panel h3 {
+    color: var(--color-gold);
+}
+
+
+/* 09. DROPDOWN MENU */
+
+html[data-theme="dark"] .dropdown-menu {
+
+    background: var(--color-card);
+    color: var(--color-foreground);
+
+    border-color: var(--color-border);
+
+}
+
+html[data-theme="dark"] .dropdown-menu a {
+    color: var(--color-foreground);
+}
+
+html[data-theme="dark"] .dropdown-menu a.is-active,
+html[data-theme="dark"] .dropdown-menu a[aria-current="location"] {
+
+    background: var(--color-surface-hover);
+    color: var(--color-gold);
+
+}
+
+@media (hover: hover) and (pointer: fine) {
+
+    html[data-theme="dark"] .dropdown-menu a:hover {
+        background: var(--color-surface-hover);
+        color: var(--color-gold);
+    }
+
+}
+
+
+/* 10. AUTHOR PHOTO */
+
+html[data-theme="dark"] .author-photo-placeholder {
+
+    background: var(--color-card);
+    color: var(--color-muted-foreground);
+
+    border-color: var(--color-border);
+
+}
+
+html[data-theme="dark"] .author-photo-placeholder::before {
+
+    border-color:
+        rgba(212, 175, 55, 0.25);
+
+}
+
+html[data-theme="dark"] .author-photo-placeholder svg {
+    color: var(--color-gold);
+}
+
+
+/* 11. EMPTY STATE */
+
+html[data-theme="dark"] .empty-state {
+
+    background: var(--color-surface);
+    color: var(--color-muted-foreground);
+
+    border-color: var(--color-border);
+
+}
+
+
+/* 12. SEARCH DIALOG */
+
+html[data-theme="dark"] .search-dialog {
+
+    background: var(--color-card);
+    color: var(--color-foreground);
+
+    border-color: var(--color-border);
+
+}
+
+html[data-theme="dark"] .search-dialog::backdrop {
+    background: rgba(0, 0, 0, 0.75);
+}
+
+html[data-theme="dark"] .search-result {
+
+    background: var(--color-surface);
+    color: var(--color-foreground);
+
+    border-color: var(--color-border);
+
+}
+
+html[data-theme="dark"] .search-result p {
+    color: var(--color-muted-foreground);
+}
+
+
+/* 13. FORM ELEMENTS */
+
+html[data-theme="dark"] input,
+html[data-theme="dark"] select,
+html[data-theme="dark"] textarea {
+
+    background: var(--color-surface);
+    color: var(--color-foreground);
+
+    border-color: var(--color-border);
+
+}
+
+html[data-theme="dark"] input::placeholder,
+html[data-theme="dark"] textarea::placeholder {
+
+    color: var(--color-muted-foreground);
+
+    opacity: 1;
+
+}
+
+
+/* 14. TABLES AND TECHNICAL CONTENT */
+
+html[data-theme="dark"] th {
+    background: var(--color-muted);
+    color: var(--color-foreground);
+}
+
+html[data-theme="dark"] td {
+    border-color: var(--color-border);
+}
+
+html[data-theme="dark"] pre,
+html[data-theme="dark"] code {
+
+    background: var(--color-muted);
+    color: var(--color-foreground);
+
+}
+
+html[data-theme="dark"] pre code {
+    background: transparent;
+}
+
+
+/* 15. VIDEO COMPONENTS */
+
+.video-placeholder h3 {
+    color: var(--color-gold);
+}
+
+.video-placeholder p {
+    color: var(--color-on-primary);
+}
+
+html[data-theme="dark"] .video-placeholder {
+    background: #1C1917;
+}
+
+
+/* 16. FOOTER THEME */
+
+.site-footer {
+
+    background: var(--color-primary);
+    color: var(--color-on-primary);
+
+}
+
+.site-footer h2 {
+    color: var(--color-gold);
+}
+
+.site-footer h3,
+.site-footer p,
+.footer-links a {
+    color: var(--color-on-primary);
+}
+
+
+/* 17. THEME TOGGLE BUTTON */
+
+#theme-toggle {
+    color: var(--color-gold);
+}
+
+#theme-toggle[aria-pressed="true"] {
+
+    background:
+        rgba(212, 175, 55, 0.15);
+
+    border-color: var(--color-gold);
+
+}
+
+
+/* 18. BACK TO TOP BUTTON */
+
+html[data-theme="dark"] .back-to-top {
+
+    background: var(--color-gold);
+    color: #1C1917;
+
+    border-color: var(--color-gold);
+
+}
+
+@media (hover: hover) and (pointer: fine) {
+
+    html[data-theme="dark"] .back-to-top:hover {
+
+        background: var(--color-gold-light);
+        color: #1C1917;
+
+    }
+
+}
+
+
+/* 19. KEYBOARD ACCESSIBILITY */
+
+html[data-theme="dark"] :focus-visible {
+
+    outline-color: var(--color-gold);
+
+}
+
+.site-header :focus-visible,
+.site-footer :focus-visible {
+
+    outline-color: var(--color-gold);
+
+}
+
+
+/* 20. TEXT SELECTION */
+
+html[data-theme="dark"] ::selection {
+
+    background: var(--color-gold);
+    color: #1C1917;
+
+}
+
+
+/* 21. SCROLLBAR */
+
+html[data-theme="dark"] {
+
+    scrollbar-color: #78716C #1C1917;
+
+}
+
+html[data-theme="light"] {
+
+    scrollbar-color: #A8A29E #FAFAF9;
+
+}
+
+
+/* 22. PRINT THEME */
+
+@media print {
+
+    html[data-theme="dark"] {
+
+        color-scheme: light;
+
+        --color-background: #FFFFFF;
+        --color-foreground: #000000;
+
+        --color-card: #FFFFFF;
+        --color-card-foreground: #000000;
+
+        --color-surface: #FFFFFF;
+        --color-muted: #F5F5F5;
+
+        --color-muted-foreground: #333333;
+
+        --color-border: #CCCCCC;
+
+        --color-accent: #000000;
+        --color-gold: #000000;
+
+    }
+
+    body,
+    .content-section,
+    .directions-section,
+    .hero-section,
+    .direction-card,
+    .resource-card,
+    .content-panel,
+    .empty-state {
+
+        background: #FFFFFF !important;
+        color: #000000 !important;
+
+        box-shadow: none !important;
+
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    p,
+    a,
+    .gold-text,
+    .eyebrow,
+    .hero-author {
+
+        color: #000000 !important;
+
+    }
+
+}
+
+
+/* END OF THEME SYSTEM */

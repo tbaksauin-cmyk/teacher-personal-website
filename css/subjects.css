@@ -1,0 +1,528 @@
+/* =========================================
+   USTAZ ALEMI
+   SUBJECT CARDS SYSTEM
+   Version: 1.0
+   ========================================= */
+
+
+/* 01. SUBJECT GRID */
+
+.subject-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    align-items: stretch;
+
+    gap: clamp(24px, 4vw, 40px);
+
+    margin-top: var(--space-8);
+}
+
+
+/* 02. BIOLOGY COLOR SYSTEM */
+
+.subject-biology {
+
+    --subject-color: #166534;
+    --subject-hover: #14532D;
+    --subject-soft: #F0FDF4;
+    --subject-border: #BBF7D0;
+    --subject-text: #FFFFFF;
+
+}
+
+
+/* 03. CHEMISTRY COLOR SYSTEM */
+
+.subject-chemistry {
+
+    --subject-color: #1E40AF;
+    --subject-hover: #1E3A8A;
+    --subject-soft: #EFF6FF;
+    --subject-border: #BFDBFE;
+    --subject-text: #FFFFFF;
+
+}
+
+
+/* 04. MAIN SUBJECT CARD */
+
+.subject-card {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+
+    background: var(--color-card);
+    color: var(--color-foreground);
+
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+
+    overflow: hidden;
+
+    box-shadow: var(--shadow-md);
+
+    transition:
+        transform var(--duration-normal) var(--ease-out),
+        border-color var(--duration-normal) ease;
+}
+
+
+/* 05. SUBJECT IMAGE */
+
+.subject-image {
+    position: relative;
+
+    width: 100%;
+
+    aspect-ratio: 16 / 9;
+
+    overflow: hidden;
+
+    background: var(--subject-soft);
+}
+
+.subject-image img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    transition:
+        transform var(--duration-slow) var(--ease-out);
+}
+
+
+/* 06. GRADE BADGE */
+
+.subject-badge {
+    position: absolute;
+
+    top: 20px;
+    left: 20px;
+
+    display: inline-flex;
+    align-items: center;
+
+    min-height: 36px;
+
+    padding: 8px 16px;
+
+    background: var(--subject-color);
+    color: var(--subject-text);
+
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: var(--radius-full);
+
+    font-family: var(--font-body);
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+
+    box-shadow: var(--shadow-sm);
+}
+
+
+/* 07. SUBJECT CONTENT */
+
+.subject-content {
+    display: flex;
+    flex-direction: column;
+
+    flex: 1;
+
+    padding: clamp(24px, 4vw, 40px);
+}
+
+.subject-label {
+    margin-bottom: 12px;
+
+    color: var(--subject-color);
+
+    font-size: var(--font-size-xs);
+    font-weight: 700;
+
+    letter-spacing: 0.1em;
+}
+
+.subject-content h3 {
+    margin-bottom: 16px;
+
+    color: var(--subject-color);
+
+    font-family: var(--font-heading);
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 700;
+
+    line-height: 1.2;
+}
+
+.subject-description {
+    margin-bottom: 24px;
+
+    color: var(--color-muted-foreground);
+
+    font-size: var(--font-size-base);
+    line-height: var(--line-height-relaxed);
+}
+
+
+/* 08. SUBJECT FEATURE LIST */
+
+.subject-features {
+    display: grid;
+
+    gap: 12px;
+
+    margin: 0 0 32px;
+    padding: 24px 0;
+
+    list-style: none;
+
+    border-top: 1px solid var(--color-border);
+}
+
+.subject-features li {
+    position: relative;
+
+    margin: 0;
+
+    padding-left: 30px;
+
+    color: var(--color-foreground);
+
+    font-size: var(--font-size-sm);
+    font-weight: 500;
+
+    line-height: 1.7;
+}
+
+.subject-features li::before {
+    content: "";
+
+    position: absolute;
+
+    top: 7px;
+    left: 3px;
+
+    width: 8px;
+    height: 14px;
+
+    border-right: 2px solid var(--subject-color);
+    border-bottom: 2px solid var(--subject-color);
+
+    transform: rotate(45deg);
+}
+
+
+/* 09. SUBJECT BUTTON */
+
+.subject-button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 16px;
+
+    width: 100%;
+    min-height: 56px;
+
+    margin-top: auto;
+
+    padding: 16px 24px;
+
+    background: var(--subject-color);
+    color: var(--subject-text);
+
+    border: 1px solid var(--subject-color);
+    border-radius: var(--radius-md);
+
+    font-family: var(--font-body);
+    font-size: var(--font-size-base);
+    font-weight: 600;
+
+    text-decoration: none;
+}
+
+.subject-button span {
+    flex-shrink: 0;
+
+    font-size: 1.5rem;
+
+    transition:
+        transform var(--duration-normal) var(--ease-out);
+}
+
+.subject-button:focus-visible {
+    outline: 3px solid var(--subject-color);
+    outline-offset: 4px;
+}
+
+.subject-button:active {
+    transform: scale(0.98);
+}
+
+
+/* 10. DESKTOP HOVER EFFECTS */
+
+@media (hover: hover) and (pointer: fine) {
+
+    .subject-card:hover {
+        transform: translateY(-4px);
+
+        border-color: var(--subject-color);
+    }
+
+    .subject-card:hover .subject-image img {
+        transform: scale(1.035);
+    }
+
+    .subject-button:hover {
+        background: var(--subject-hover);
+        color: var(--subject-text);
+
+        border-color: var(--subject-hover);
+
+        text-decoration: none;
+    }
+
+    .subject-button:hover span {
+        transform: translateX(4px);
+    }
+
+}
+
+
+/* 11. DARK THEME */
+
+html[data-theme="dark"] .subject-biology {
+
+    --subject-color: #86EFAC;
+    --subject-hover: #BBF7D0;
+    --subject-soft: #14281D;
+    --subject-border: #166534;
+    --subject-text: #052E16;
+
+}
+
+html[data-theme="dark"] .subject-chemistry {
+
+    --subject-color: #93C5FD;
+    --subject-hover: #BFDBFE;
+    --subject-soft: #172554;
+    --subject-border: #1E40AF;
+    --subject-text: #172554;
+
+}
+
+html[data-theme="dark"] .subject-card {
+    background: var(--color-card);
+    color: var(--color-foreground);
+
+    border-color: var(--subject-border);
+}
+
+html[data-theme="dark"] .subject-description {
+    color: var(--color-muted-foreground);
+}
+
+
+/* 12. TABLET SUPPORT */
+
+@media (min-width: 768px)
+and (max-width: 1023px) {
+
+    .subject-grid {
+        gap: 20px;
+    }
+
+    .subject-content {
+        padding: 24px;
+    }
+
+    .subject-content h3 {
+        font-size: 2rem;
+    }
+
+    .subject-button {
+        padding: 14px 16px;
+    }
+
+}
+
+
+/* 13. MOBILE SUPPORT */
+
+@media (max-width: 767px) {
+
+    .subject-grid {
+        grid-template-columns: minmax(0, 1fr);
+
+        gap: 24px;
+    }
+
+    .subject-card {
+        border-radius: var(--radius-lg);
+    }
+
+    .subject-content {
+        padding: 24px;
+    }
+
+    .subject-content h3 {
+        font-size: 2rem;
+    }
+
+    .subject-badge {
+        top: 12px;
+        left: 12px;
+
+        padding: 6px 12px;
+
+        font-size: 0.75rem;
+    }
+
+    .subject-features {
+        gap: 10px;
+
+        margin-bottom: 24px;
+    }
+
+    .subject-button {
+        min-height: 52px;
+
+        padding: 14px 16px;
+    }
+
+}
+
+
+/* 14. SMALL MOBILE SUPPORT */
+
+@media (max-width: 374px) {
+
+    .subject-content {
+        padding: 16px;
+    }
+
+    .subject-content h3 {
+        font-size: 1.75rem;
+    }
+
+    .subject-button {
+        font-size: 0.875rem;
+    }
+
+}
+
+
+/* 15. INTERACTIVE BOARD SUPPORT */
+
+@media (min-width: 1440px)
+and (pointer: coarse) {
+
+    .subject-content {
+        padding: 40px;
+    }
+
+    .subject-content h3 {
+        font-size: 3rem;
+    }
+
+    .subject-description,
+    .subject-features li {
+        font-size: 1.25rem;
+    }
+
+    .subject-button {
+        min-height: 64px;
+
+        font-size: 1.25rem;
+    }
+
+    .subject-badge {
+        font-size: 1rem;
+    }
+
+}
+
+
+/* 16. REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .subject-card,
+    .subject-image img,
+    .subject-button,
+    .subject-button span {
+        transition: none !important;
+    }
+
+    .subject-card:hover,
+    .subject-card:hover .subject-image img,
+    .subject-button:active,
+    .subject-button:hover span {
+        transform: none !important;
+    }
+
+}
+
+
+/* 17. HIGH CONTRAST SUPPORT */
+
+@media (forced-colors: active) {
+
+    .subject-card,
+    .subject-button,
+    .subject-badge {
+        border: 1px solid ButtonText;
+    }
+
+    .subject-features li::before {
+        border-color: CanvasText;
+    }
+
+}
+
+
+/* 18. PRINT SUPPORT */
+
+@media print {
+
+    .subject-grid {
+        display: block;
+    }
+
+    .subject-card {
+        margin-bottom: 24px;
+
+        background: #FFFFFF !important;
+        color: #000000 !important;
+
+        box-shadow: none;
+
+        break-inside: avoid;
+    }
+
+    .subject-content h3,
+    .subject-label,
+    .subject-description,
+    .subject-features li {
+        color: #000000 !important;
+    }
+
+    .subject-button {
+        display: none;
+    }
+
+}
+
+
+/* END OF SUBJECT CARDS SYSTEM */

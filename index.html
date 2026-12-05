@@ -1,0 +1,1024 @@
+<!DOCTYPE html>
+<html lang="kk" data-theme="light">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ҰСТАЗ ӘЛЕМІ — Білім, ғылым және технология</title>
+
+    <meta name="description" content="Бақсауин Тастанбектің авторлық білім беру порталы. Білім, ғылым, педагогика, жасанды интеллект және цифрлық технологиялар.">
+
+    <meta name="author" content="БАҚСАУИН ТАСТАНБЕК">
+    <meta name="theme-color" content="#1C1917">
+
+    <link rel="stylesheet" href="css/fonts.css">
+    <link rel="stylesheet" href="css/tokens.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/themes.css">
+    <link rel="stylesheet" href="css/subjects.css">
+</head>
+
+<body>
+
+<a class="skip-link" href="#main-content">
+    Негізгі мазмұнға өту
+</a>
+
+<!-- ======================================
+     HEADER
+======================================= -->
+
+<header class="site-header" id="site-header">
+
+    <div class="container header-inner">
+
+        <a href="#home" class="brand" aria-label="Ұстаз әлемі — басты бет">
+
+            <svg class="brand-icon"
+                 width="48" height="48"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="1.5"
+                 aria-hidden="true">
+
+                <path d="M2 10L12 4L22 10L12 16L2 10Z"/>
+                <path d="M6 12V17C9 20 15 20 18 17V12"/>
+                <path d="M22 10V17"/>
+
+            </svg>
+
+            <div class="brand-text">
+                <strong>ҰСТАЗ ӘЛЕМІ</strong>
+                <span>Білім • Ғылым • Технология</span>
+            </div>
+
+        </a>
+
+        <div class="header-actions">
+
+            <button type="button"
+                    id="search-toggle"
+                    class="icon-button"
+                    aria-label="Іздеу"
+                    aria-controls="search-dialog"
+                    hidden>
+
+                <svg width="24" height="24"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="2"
+                     aria-hidden="true">
+                    <circle cx="11" cy="11" r="7"/>
+                    <path d="M16 16L21 21"/>
+                </svg>
+
+            </button>
+
+            <button type="button"
+                    id="theme-toggle"
+                    class="icon-button"
+                    aria-label="Экран режимін ауыстыру"
+                    hidden>
+
+                <svg width="24" height="24"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="2"
+                     aria-hidden="true">
+                    <path d="M20 15A9 9 0 0 1 9 4A9 9 0 1 0 20 15Z"/>
+                </svg>
+
+            </button>
+
+            <button type="button"
+                    id="menu-toggle"
+                    class="icon-button menu-toggle"
+                    aria-label="Мәзірді ашу"
+                    aria-expanded="false"
+                    aria-controls="main-navigation"
+                    hidden>
+
+                <svg width="24" height="24"
+                     viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="2"
+                     aria-hidden="true">
+                    <path d="M3 6H21M3 12H21M3 18H21"/>
+                </svg>
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- MAIN NAVIGATION -->
+
+    <nav id="main-navigation"
+         class="main-navigation"
+         aria-label="Негізгі мәзір">
+
+        <div class="container nav-inner">
+
+            <a href="#home" class="nav-link">Басты бет</a>
+
+            <details class="nav-group">
+                <summary>Білім</summary>
+                <div class="dropdown-menu">
+                    <a href="#subjects">Пәндер әлемі</a>
+                    <a href="#materials">Оқу материалдары</a>
+                    <a href="#interactive">Интерактивті білім</a>
+                    <a href="#library">Электрондық кітапхана</a>
+                    <a href="#videos">Бейнематериалдар</a>
+                    <a href="#students">Оқушыларға көмек</a>
+                </div>
+            </details>
+
+            <a href="#science" class="nav-link">Ғылым</a>
+
+            <details class="nav-group">
+                <summary>Технология</summary>
+                <div class="dropdown-menu">
+                    <a href="#ai">Жасанды интеллект</a>
+                    <a href="#technology">Цифрлық технологиялар</a>
+                    <a href="#projects">Авторлық жобалар</a>
+                </div>
+            </details>
+
+            <details class="nav-group">
+                <summary>Әдістеме</summary>
+                <div class="dropdown-menu">
+                    <a href="#methodology">Әдістемелік қор</a>
+                    <a href="#teachers">Мұғалімдерге көмек</a>
+                </div>
+            </details>
+
+            <details class="nav-group">
+                <summary>Портфолио</summary>
+                <div class="dropdown-menu">
+                    <a href="#about">Мен туралы</a>
+                    <a href="#portfolio">Кәсіби портфолио</a>
+                    <a href="#gallery">Фотогалерея</a>
+                </div>
+            </details>
+
+            <details class="nav-group">
+                <summary>Ақпарат</summary>
+                <div class="dropdown-menu">
+                    <a href="#news">Жаңалықтар</a>
+                    <a href="#links">Пайдалы сілтемелер</a>
+                    <a href="#contact">Байланыс</a>
+                </div>
+            </details>
+
+        </div>
+
+    </nav>
+
+</header>
+
+<!-- ======================================
+     MAIN CONTENT
+======================================= -->
+
+<main id="main-content">
+
+    <!-- 01. HOME -->
+
+    <section id="home" class="hero-section">
+
+        <div class="container hero-layout">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">
+                    АВТОРЛЫҚ БІЛІМ БЕРУ ПОРТАЛЫ
+                </p>
+
+                <h1>
+                    Білім мен ғылымның
+                    <span class="gold-text">жаңа кеңістігі</span>
+                </h1>
+
+                <p class="hero-author">
+                    БАҚСАУИН ТАСТАНБЕК
+                </p>
+
+                <p class="hero-profession">
+                    Магистр, химия-биология пәнінің мұғалімі,
+                    педагог-зерттеуші
+                </p>
+
+                
+                <p class="hero-description">
+                    Білім беру, ғылым, педагогика, жасанды
+                    интеллект және цифрлық технологияларды
+                    біріктіретін авторлық білім беру кеңістігі.
+                </p>
+
+                <div class="hero-actions">
+
+                    <a href="#directions"
+                       class="button button-primary">
+                        Білім ресурстарын қарау
+                    </a>
+
+                    <a href="#about"
+                       class="button button-secondary">
+                        Мен туралы
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="hero-visual">
+
+                <img class="author-photo" src="images/author.webp" alt="Author portrait" width="900" height="1200" fetchpriority="high" decoding="async">
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- MAIN DIRECTIONS -->
+
+    <section id="directions" class="directions-section">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">БІЛІМ БЕРУ КЕҢІСТІГІ</p>
+
+                <h2>Негізгі бағыттар</h2>
+
+                <p>
+                    Білім. Ғылым. Технология. Шығармашылық.
+                </p>
+
+            </div>
+
+            <div class="directions-grid">
+
+                <a href="#subjects" class="direction-card">
+                    <span class="card-number">01</span>
+                    <h3>Білім беру</h3>
+                    <p>Пәндер және оқу материалдары.</p>
+                </a>
+
+                <a href="#science" class="direction-card">
+                    <span class="card-number">02</span>
+                    <h3>Ғылым әлемі</h3>
+                    <p>Зерттеулер, тәжірибелер және ғылыми деректер.</p>
+                </a>
+
+                <a href="#ai" class="direction-card">
+                    <span class="card-number">03</span>
+                    <h3>Жасанды интеллект</h3>
+                    <p>AI құралдары, промпттар және нұсқаулықтар.</p>
+                </a>
+
+                <a href="#technology" class="direction-card">
+                    <span class="card-number">04</span>
+                    <h3>Цифрлық технологиялар</h3>
+                    <p>Бағдарламалар және цифрлық дағдылар.</p>
+                </a>
+
+                <a href="#methodology" class="direction-card">
+                    <span class="card-number">05</span>
+                    <h3>Әдістемелік қор</h3>
+                    <p>Педагогикалық әдістер мен тәжірибелер.</p>
+                </a>
+
+                <a href="#library" class="direction-card">
+                    <span class="card-number">06</span>
+                    <h3>Электрондық кітапхана</h3>
+                    <p>Оқулықтар, кітаптар және ғылыми әдебиеттер.</p>
+                </a>
+
+                <a href="#videos" class="direction-card">
+                    <span class="card-number">07</span>
+                    <h3>Бейнематериалдар</h3>
+                    <p>Бейнесабақтар және бейненұсқаулықтар.</p>
+                </a>
+
+                <a href="#projects" class="direction-card">
+                    <span class="card-number">08</span>
+                    <h3>Авторлық жобалар</h3>
+                    <p>Білім беруге арналған цифрлық жобалар.</p>
+                </a>
+
+                <a href="#portfolio" class="direction-card">
+                    <span class="card-number">09</span>
+                    <h3>Портфолио</h3>
+                    <p>Кәсіби жетістіктер және авторлық жұмыстар.</p>
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- 02. ABOUT -->
+
+    <section id="about" class="content-section">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">АВТОР ТУРАЛЫ</p>
+                <h2>Мен туралы</h2>
+            </div>
+
+            <article class="content-panel">
+
+                <h3>БАҚСАУИН ТАСТАНБЕК</h3>
+
+                <p>
+                    Магистр, химия-биология пәнінің мұғалімі,
+                    педагог-зерттеуші.
+                </p>
+
+                
+
+                <p>
+                    Кәсіби бағыттары: білім беру, педагогикалық
+                    әдістеме, ғылым, жасанды интеллект және
+                    цифрлық білім беру технологиялары.
+                </p>
+
+                <p class="empty-state">
+                    Толық өмірбаян мен еңбек жолы туралы
+                    мәліметтер кейін енгізіледі.
+                </p>
+
+            </article>
+<article class="content-panel" id="portal-intro-video" style="margin-top:24px;"><h3>&laquo;&#1200;&#1057;&#1058;&#1040;&#1047; &#1240;&#1051;&#1045;&#1052;&#1030;&raquo; &#1090;&#1072;&#1085;&#1099;&#1089;&#1090;&#1099;&#1088;&#1099;&#1083;&#1099;&#1084;&#1099;</h3><video poster="images/ustaz-alemi-intro-poster.webp" controls playsinline preload="none" aria-label="&#1200;&#1057;&#1058;&#1040;&#1047; &#1240;&#1051;&#1045;&#1052;&#1030;" style="display:block;width:100%;max-width:960px;aspect-ratio:16/9;margin:20px auto;border:1px solid #D4AF37;border-radius:16px;background:#121110;"><source src="videos/ustaz-alemi-intro.mp4" type="video/mp4"></video></article>
+
+        </div>
+
+    </section>
+
+    <!-- 03. SUBJECTS -->
+
+    <section id="subjects" class="content-section">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <p class="eyebrow">
+                АВТОРЛЫҚ ПӘНДІК РЕСУРСТАР
+            </p>
+
+            <h2>Пәндер әлемі</h2>
+
+            <p>
+                Биология және химия пәндеріне арналған
+                заманауи білім беру ресурстары.
+            </p>
+
+        </div>
+
+        <div class="subject-grid">
+
+            <!-- BIOLOGY -->
+
+            <article class="subject-card subject-biology">
+
+                <div class="subject-image">
+
+                    <img src="images/biology-cover.webp"
+                         alt="Биология әлемі"
+                         width="1200"
+                         height="675"
+                         loading="lazy">
+
+                    <span class="subject-badge">
+                        7–11-сыныптар
+                    </span>
+
+                </div>
+
+                <div class="subject-content">
+
+                    <p class="subject-label">
+                        ТІРШІЛІК ТУРАЛЫ ҒЫЛЫМ
+                    </p>
+
+                    <h3>БИОЛОГИЯ</h3>
+
+                    <p class="subject-description">
+                        Тірі ағзалардың құрылысы,
+                        тіршілік әрекеттері, табиғат
+                        және биологиялық заңдылықтар.
+                    </p>
+
+                    <ul class="subject-features">
+
+                        <li>Қысқа мерзімді жоспарлар (ҚМЖ)</li>
+
+                        <li>Күнтізбелік-тақырыптық жоспарлар</li>
+
+                        <li>Сабақ презентациялары</li>
+
+                        <li>БЖБ және ТЖБ тапсырмалары</li>
+
+                        <li>Интерактивті тесттер мен ойындар</li>
+
+                        <li>Зертханалық жұмыстар</li>
+
+                        <li>Электрондық оқулықтар</li>
+
+                        <li>Ғылыми бейнематериалдар</li>
+
+                    </ul>
+
+                    <a href="pages/biology.html"
+                       class="button subject-button">
+
+                        Биология әлеміне өту
+
+                        <span aria-hidden="true">→</span>
+
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- CHEMISTRY -->
+
+            <article class="subject-card subject-chemistry">
+
+                <div class="subject-image">
+
+                    <img src="images/chemistry-cover.webp"
+                         alt="Химия әлемі"
+                         width="1200"
+                         height="675"
+                         loading="lazy">
+
+                    <span class="subject-badge">
+                        7–11-сыныптар
+                    </span>
+
+                </div>
+
+                <div class="subject-content">
+
+                    <p class="subject-label">
+                        ЗАТТАР ТУРАЛЫ ҒЫЛЫМ
+                    </p>
+
+                    <h3>ХИМИЯ</h3>
+
+                    <p class="subject-description">
+                        Заттардың құрамы, құрылысы,
+                        қасиеттері, химиялық реакциялар
+                        және олардың заңдылықтары.
+                    </p>
+
+                    <ul class="subject-features">
+
+                        <li>Қысқа мерзімді жоспарлар (ҚМЖ)</li>
+
+                        <li>Күнтізбелік-тақырыптық жоспарлар</li>
+
+                        <li>Сабақ презентациялары</li>
+
+                        <li>БЖБ және ТЖБ тапсырмалары</li>
+
+                        <li>Интерактивті тесттер мен ойындар</li>
+
+                        <li>Химиялық тәжірибелер</li>
+
+                        <li>Электрондық оқулықтар</li>
+
+                        <li>Ғылыми бейнематериалдар</li>
+
+                    </ul>
+
+                    <a href="pages/chemistry.html"
+                       class="button subject-button">
+
+                        Химия әлеміне өту
+
+                        <span aria-hidden="true">→</span>
+
+                    </a>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+    <!-- 04. MATERIALS -->
+
+    <section id="materials" class="content-section">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">ОҚУ РЕСУРСТАРЫ</p>
+                <h2>Оқу материалдары</h2>
+            </div>
+
+            <div class="resource-grid">
+
+                <article class="resource-card">
+                    <h3>ҚМЖ</h3>
+                    <p>Қысқа мерзімді сабақ жоспарлары.</p>
+                </article>
+
+                <article class="resource-card">
+                    <h3>КТЖ</h3>
+                    <p>Күнтізбелік-тақырыптық жоспарлар.</p>
+                </article>
+
+                <article class="resource-card">
+                    <h3>Презентациялар</h3>
+                    <p>Сабаққа арналған PowerPoint материалдары.</p>
+                </article>
+
+                <article class="resource-card">
+                    <h3>БЖБ және ТЖБ</h3>
+                    <p>Жиынтық бағалау тапсырмалары.</p>
+                </article>
+
+                <article class="resource-card">
+                    <h3>Жұмыс парақтары</h3>
+                    <p>Оқушыларға арналған практикалық тапсырмалар.</p>
+                </article>
+
+                <article class="resource-card">
+                    <h3>Зертханалық жұмыстар</h3>
+                    <p>Тәжірибелер мен зерттеу тапсырмалары.</p>
+                </article>
+
+            </div>
+
+            <p class="empty-state">
+                Жүктеуге арналған файлдар әзірге жарияланған жоқ.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- 05. SCIENCE -->
+
+    <section id="science" class="content-section">
+        <div class="container">
+            <div class="section-heading">
+                <p class="eyebrow">ЗЕРТТЕУ ЖӘНЕ ТАНЫМ</p>
+                <h2>Ғылым әлемі</h2>
+            </div>
+            <p>Ғылыми мақалалар, зерттеулер, тәжірибелер және қызықты деректер.</p>
+            <p class="empty-state">Ғылыми материалдар кейін қосылады.</p>
+        </div>
+    </section>
+
+    <!-- 06. METHODOLOGY -->
+
+    <section id="methodology" class="content-section">
+        <div class="container">
+            <div class="section-heading">
+                <p class="eyebrow">ПЕДАГОГИКАЛЫҚ ТӘЖІРИБЕ</p>
+                <h2>Әдістемелік қор</h2>
+            </div>
+            <p>Оқыту әдістері, авторлық бағдарламалар, ашық сабақтар, семинарлар және шеберлік сабақтары.</p>
+            <p class="empty-state">Әдістемелік материалдар кейін жарияланады.</p>
+        </div>
+    </section>
+
+    <!-- 07. ARTIFICIAL INTELLIGENCE -->
+
+    <section id="ai" class="content-section">
+        <div class="container">
+            <div class="section-heading">
+                <p class="eyebrow">ЗАМАНАУИ БІЛІМ</p>
+                <h2>Жасанды интеллект</h2>
+            </div>
+
+            <div class="resource-grid">
+
+                <article class="resource-card">
+                    <h3>ChatGPT</h3>
+                    <p>Мәтіндер, тапсырмалар және білім беру материалдары.</p>
+                    <a href="https://chatgpt.com/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Ресми сайт
+                    </a>
+                </article>
+
+                <article class="resource-card">
+                    <h3>Gemini</h3>
+                    <p>Жасанды интеллект арқылы ақпаратпен жұмыс.</p>
+                    <a href="https://gemini.google.com/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Ресми сайт
+                    </a>
+                </article>
+
+                <article class="resource-card">
+                    <h3>Claude</h3>
+                    <p>Мәтіндер мен құжаттарды талдау.</p>
+                    <a href="https://claude.ai/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Ресми сайт
+                    </a>
+                </article>
+
+                <article class="resource-card">
+                    <h3>NotebookLM</h3>
+                    <p>Дереккөздер негізінде оқу материалдарын әзірлеу.</p>
+                    <a href="https://notebooklm.google.com/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Ресми сайт
+                    </a>
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 08. TECHNOLOGY -->
+
+    <section id="technology" class="content-section">
+        <div class="container">
+            <div class="section-heading">
+                <p class="eyebrow">ЦИФРЛЫҚ ДАҒДЫЛАР</p>
+                <h2>Цифрлық технологиялар</h2>
+            </div>
+
+            <div class="resource-grid">
+
+                <article class="resource-card">
+                    <h3>Microsoft Word</h3>
+                    <p>Құжаттарды дайындау және өңдеу.</p>
+                </article>
+
+                <article class="resource-card">
+                    <h3>Microsoft Excel</h3>
+                    <p>Кестелер, формулалар және автоматты есептеулер.</p>
+                </article>
+
+                <article class="resource-card">
+                    <h3>Microsoft PowerPoint</h3>
+                    <p>Кәсіби презентациялар жасау.</p>
+                </article>
+
+                <article class="resource-card">
+                    <h3>Google құралдары</h3>
+                    <p>Құжаттар, кестелер және онлайн ресурстар.</p>
+                </article>
+
+                <article class="resource-card">
+                    <h3>HTML, CSS, JavaScript</h3>
+                    <p>Сайттар және интерактивті ресурстар әзірлеу.</p>
+                </article>
+
+                <article class="resource-card">
+                    <h3>Бағдарламалар</h3>
+                    <p>Орнату, баптау және пайдалану нұсқаулықтары.</p>
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 09. INTERACTIVE -->
+
+    <section id="interactive" class="content-section">
+        <div class="container">
+            <div class="section-heading">
+                <p class="eyebrow">БЕЛСЕНДІ ОҚЫТУ</p>
+                <h2>Интерактивті білім</h2>
+            </div>
+            <p>Тесттер, білім беру ойындары, викториналар және интерактивті тапсырмалар.</p>
+            <p class="empty-state">Тапсырмалар кейін орналастырылады.</p>
+        </div>
+    </section>
+
+    <!-- 10. LIBRARY -->
+
+    <section id="library" class="content-section">
+        <div class="container">
+            <div class="section-heading">
+                <p class="eyebrow">БІЛІМ ҚАЗЫНАСЫ</p>
+                <h2>Электрондық кітапхана</h2>
+            </div>
+            <p>Оқулықтар, ғылыми кітаптар, энциклопедиялар және ашық білім беру ресурстары.</p>
+            <p class="empty-state">Кітаптардың ресми сілтемелері кейін қосылады.</p>
+        </div>
+    </section>
+
+    <!-- 11. VIDEOS -->
+
+    <section id="videos" class="content-section">
+        <div class="container">
+            <div class="section-heading">
+                <p class="eyebrow">КӨРНЕКІ БІЛІМ</p>
+                <h2>Бейнематериалдар</h2>
+            </div>
+            <p>Бейнесабақтар, ғылыми анимациялар және бағдарламаларды пайдалану нұсқаулықтары.</p>
+            <div class="video-placeholder">
+                <h3>ҰСТАЗ ӘЛЕМІ</h3>
+                <p>Авторлық бейнетаныстырылым кейін орналастырылады.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 12. TEACHERS -->
+
+    <section id="teachers" class="content-section">
+        <div class="container">
+            <div class="section-heading">
+                <p class="eyebrow">КӘСІБИ ҚОЛДАУ</p>
+                <h2>Мұғалімдерге көмек</h2>
+            </div>
+            <p>Аттестаттау, нормативтік құжаттар, біліктілікті арттыру және құжат үлгілері.</p>
+            <p class="empty-state">Ресми дереккөздермен тексерілген материалдар кейін қосылады.</p>
+        </div>
+    </section>
+
+    <!-- 13. STUDENTS -->
+
+    <section id="students" class="content-section">
+        <div class="container">
+            <div class="section-heading">
+                <p class="eyebrow">ОҚУШЫНЫҢ ДАМУЫ</p>
+                <h2>Оқушыларға көмек</h2>
+            </div>
+            <p>ҰБТ, олимпиадалар, ғылыми жобалар, пәндік тапсырмалар және мамандық таңдау.</p>
+            <p class="empty-state">Оқу ресурстары кейін жарияланады.</p>
+        </div>
+    </section>
+
+    <!-- 14. PROJECTS -->
+
+    <section id="projects" class="content-section">
+        <div class="container">
+            <div class="section-heading">
+                <p class="eyebrow">АВТОРЛЫҚ ӘЗІРЛЕМЕЛЕР</p>
+                <h2>Авторлық жобалар</h2>
+            </div>
+
+            <div class="resource-grid">
+
+                <article class="resource-card">
+                    <h3>BIO MEMORY</h3>
+                    <p>Интерактивті биологиялық білім беру жобасы.</p>
+                    <p class="empty-state">Жоба сілтемесі кейін қосылады.</p>
+                </article>
+
+                <article class="resource-card">
+                    <h3>BIO MEMORY School Platform</h3>
+                    <p>Білім беру платформасының жеке жобасы.</p>
+                    <p class="empty-state">Жоба әзірлену кезеңінде.</p>
+                </article>
+
+                <article class="resource-card">
+                    <h3>БИОЛОГИЯ ӘЛЕМІ</h3>
+                    <p>Биология пәніне арналған авторлық ресурс.</p>
+                    <p class="empty-state">Жоба сілтемесі кейін қосылады.</p>
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 15. PORTFOLIO -->
+
+    <section id="portfolio" class="content-section">
+        <div class="container">
+            <div class="section-heading">
+                <p class="eyebrow">КӘСІБИ ЖЕТІСТІКТЕР</p>
+                <h2>Портфолио</h2>
+            </div>
+
+            <div class="resource-grid">
+                <article class="resource-card">
+                    <h3>Дипломдар</h3>
+                    <p class="empty-state">Материалдар кейін қосылады.</p>
+                </article>
+                <article class="resource-card">
+                    <h3>Сертификаттар</h3>
+                    <p class="empty-state">Материалдар кейін қосылады.</p>
+                </article>
+                <article class="resource-card">
+                    <h3>Ғылыми жұмыстар</h3>
+                    <p class="empty-state">Материалдар кейін қосылады.</p>
+                </article>
+                <article class="resource-card">
+                    <h3>Марапаттар</h3>
+                    <p class="empty-state">Материалдар кейін қосылады.</p>
+                </article>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 16. GALLERY -->
+
+    <section id="gallery" class="content-section">
+        <div class="container">
+            <div class="section-heading">
+                <p class="eyebrow">КӘСІБИ ӨМІР</p>
+                <h2>Фотогалерея</h2>
+            </div>
+            <p>Сабақтар, семинарлар, конференциялар және мектеп іс-шаралары.</p>
+            <p class="empty-state">Рұқсат етілген нақты фотосуреттер кейін қосылады.</p>
+        </div>
+    </section>
+
+    <!-- 17. NEWS -->
+
+    <section id="news" class="content-section">
+        <div class="container">
+            <div class="section-heading">
+                <p class="eyebrow">ЖАҢА АҚПАРАТ</p>
+                <h2>Жаңалықтар</h2>
+            </div>
+            <p>Білім беру, ғылым, технология және авторлық жобалар жаңалықтары.</p>
+            <p class="empty-state">Жаңалықтар әзірге жарияланған жоқ.</p>
+        </div>
+    </section>
+
+    <!-- 18. LINKS -->
+
+    <section id="links" class="content-section">
+        <div class="container">
+            <div class="section-heading">
+                <p class="eyebrow">СЫРТҚЫ РЕСУРСТАР</p>
+                <h2>Пайдалы сілтемелер</h2>
+            </div>
+
+            <div class="resource-grid">
+
+                <article class="resource-card">
+                    <h3>ҚР Оқу-ағарту министрлігі</h3>
+                    <a href="https://www.gov.kz/memleket/entities/edu"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Ресми сайт
+                    </a>
+                </article>
+
+                <article class="resource-card">
+                    <h3>Әділет</h3>
+                    <a href="https://adilet.zan.kz/kaz"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Нормативтік құжаттар
+                    </a>
+                </article>
+
+                <article class="resource-card">
+                    <h3>OpenStax</h3>
+                    <a href="https://openstax.org/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Ашық оқулықтар
+                    </a>
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 19. CONTACT -->
+
+    <section id="contact" class="content-section">
+        <div class="container">
+            <div class="section-heading">
+                <p class="eyebrow">КЕРІ БАЙЛАНЫС</p>
+                <h2>Байланыс</h2>
+            </div>
+
+            <article class="content-panel">
+                <h3>БАҚСАУИН ТАСТАНБЕК</h3>
+                <p>Химия-биология пәнінің мұғалімі.</p>
+                <p class="empty-state">
+                    Автор рұқсат берген байланыс мәліметтері
+                    кейін жарияланады.
+                </p>
+            </article>
+
+        </div>
+    </section>
+
+</main>
+
+<!-- ======================================
+     FOOTER
+======================================= -->
+
+<footer class="site-footer">
+
+    <div class="container footer-layout">
+
+        <div class="footer-brand">
+            <h2>ҰСТАЗ ӘЛЕМІ</h2>
+            <p>Білім. Ғылым. Технология. Шығармашылық.</p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Негізгі бөлімдер</h3>
+            <a href="#home">Басты бет</a>
+            <a href="#about">Мен туралы</a>
+            <a href="#materials">Оқу материалдары</a>
+            <a href="#projects">Авторлық жобалар</a>
+            <a href="#contact">Байланыс</a>
+        </div>
+
+        <div class="footer-author">
+            <h3>Автор</h3>
+            <p>БАҚСАУИН ТАСТАНБЕК</p>
+            <p>Авторлық білім беру порталы</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 ҰСТАЗ ӘЛЕМІ. Барлық құқықтар қорғалған.</p>
+    </div>
+
+</footer>
+
+<!-- ======================================
+     SEARCH DIALOG
+======================================= -->
+
+<dialog id="search-dialog" class="search-dialog">
+
+    <div class="search-dialog-header">
+
+        <h2>Сайт бойынша іздеу</h2>
+
+        <form method="dialog">
+            <button type="submit" class="button">
+                Жабу
+            </button>
+        </form>
+
+    </div>
+
+    <label for="site-search">Іздеу сөзін енгізіңіз</label>
+
+    <input type="search"
+           id="site-search"
+           placeholder="Пән, тақырып немесе материал..."
+           autocomplete="off">
+
+    <div id="search-results" aria-live="polite"></div>
+
+</dialog>
+
+<!-- BACK TO TOP -->
+
+<a href="#home"
+   id="back-to-top"
+   class="back-to-top"
+   aria-label="Жоғарыға көтерілу">
+    Жоғарыға
+</a>
+
+<!-- JAVASCRIPT FILES -->
+
+<script src="js/theme.js" defer></script>
+<script src="js/navigation.js" defer></script>
+<script src="js/search.js" defer></script>
+<script src="js/filters.js" defer></script>
+<script src="js/materials.js" defer></script>
+<script src="js/animations.js" defer></script>
+<script src="js/main.js" defer></script>
+
+</body>
+</html>

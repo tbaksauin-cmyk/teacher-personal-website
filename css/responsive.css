@@ -1,0 +1,751 @@
+/* =========================================
+   USTAZ ALEMI
+   RESPONSIVE DESIGN SYSTEM
+   Version: 1.0
+   ========================================= */
+
+
+/* 01. GLOBAL RESPONSIVE PROTECTION */
+
+html,
+body {
+    max-width: 100%;
+}
+
+.container,
+.hero-content,
+.hero-visual,
+.resource-card,
+.direction-card,
+.content-panel,
+.footer-layout > div {
+    min-width: 0;
+}
+
+img,
+video,
+iframe {
+    max-width: 100%;
+}
+
+button,
+a,
+input,
+select,
+textarea {
+    touch-action: manipulation;
+}
+
+h1,
+h2,
+h3,
+p,
+a {
+    overflow-wrap: break-word;
+}
+
+
+/* 02. LARGE DESKTOP - 1920PX AND ABOVE */
+
+@media (min-width: 1920px) {
+
+    :root {
+        --container-max: 1600px;
+        --container-padding: 48px;
+
+        --font-size-hero: 4rem;
+        --font-size-section: 2.5rem;
+
+        --section-padding: 96px;
+    }
+
+    .hero-section {
+        min-height: 720px;
+    }
+
+    .hero-layout {
+        gap: 96px;
+    }
+
+    .hero-description {
+        font-size: 1.125rem;
+    }
+
+    .author-photo,
+    .author-photo-placeholder {
+        max-width: 480px;
+    }
+
+    .directions-grid,
+    .resource-grid {
+        grid-template-columns:
+            repeat(3, minmax(0, 1fr));
+
+        gap: 32px;
+    }
+
+}
+
+
+/* 03. DESKTOP - 1440PX TO 1919PX */
+
+@media (min-width: 1440px)
+and (max-width: 1919px) {
+
+    :root {
+        --container-max: 1440px;
+        --container-padding: 48px;
+    }
+
+    .hero-section {
+        min-height: 650px;
+    }
+
+    .hero-layout {
+        gap: 80px;
+    }
+
+    .directions-grid,
+    .resource-grid {
+        grid-template-columns:
+            repeat(3, minmax(0, 1fr));
+    }
+
+}
+
+
+/* 04. LAPTOP - 1024PX TO 1439PX */
+
+@media (min-width: 1024px)
+and (max-width: 1439px) {
+
+    :root {
+        --container-padding: 32px;
+        --section-padding: 64px;
+    }
+
+    .hero-layout {
+        gap: 48px;
+    }
+
+    .hero-section {
+        min-height: 560px;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(2.5rem, 4.5vw, 3.5rem);
+    }
+
+    .nav-inner {
+        gap: 4px;
+    }
+
+    .nav-link,
+    .nav-group > summary {
+        padding-inline: 12px;
+    }
+
+    .directions-grid,
+    .resource-grid {
+        gap: 20px;
+    }
+
+}
+
+
+/* 05. TABLET - 768PX TO 1023PX */
+
+@media (min-width: 768px)
+and (max-width: 1023px) {
+
+    :root {
+        --container-padding: 24px;
+        --section-padding: 56px;
+
+        --font-size-hero: 2.75rem;
+        --font-size-section: 2rem;
+    }
+
+    .hero-section {
+        min-height: auto;
+    }
+
+    .hero-layout {
+        grid-template-columns:
+            minmax(0, 1.2fr)
+            minmax(0, 0.8fr);
+
+        gap: 32px;
+    }
+
+    .hero-profession {
+        font-size: 1rem;
+    }
+
+    .hero-actions {
+        gap: 12px;
+    }
+
+    .author-photo,
+    .author-photo-placeholder {
+        max-width: 320px;
+    }
+
+    .nav-inner {
+        gap: 4px;
+    }
+
+    .nav-link,
+    .nav-group > summary {
+        font-size: 0.875rem;
+        padding-inline: 10px;
+    }
+
+    .directions-grid,
+    .resource-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 20px;
+    }
+
+    .footer-layout {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 32px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+}
+
+
+/* 06. MOBILE - UP TO 767PX */
+
+@media (max-width: 767px) {
+
+    :root {
+        --container-padding: 16px;
+        --section-padding: 48px;
+
+        --font-size-hero: 2.25rem;
+        --font-size-section: 1.75rem;
+
+        --header-height: 72px;
+    }
+
+    html {
+        scroll-padding-top: 16px;
+    }
+
+    .site-header {
+        position: relative;
+    }
+
+    .header-inner {
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .brand {
+        flex: 1 1 auto;
+        gap: 8px;
+    }
+
+    .brand-icon {
+        width: 36px;
+        height: 36px;
+    }
+
+    .brand-text strong {
+        font-size: 1.5rem;
+    }
+
+    .brand-text span {
+        font-size: 0.7rem;
+    }
+
+    .header-actions {
+        gap: 8px;
+    }
+
+    .icon-button {
+        width: 44px;
+        height: 44px;
+    }
+
+    .menu-toggle:not([hidden]) {
+        display: inline-flex;
+    }
+
+
+    /* Mobile navigation */
+
+    .main-navigation {
+        width: 100%;
+    }
+
+    .main-navigation.is-collapsed {
+        display: none;
+    }
+
+    .main-navigation.is-open {
+        display: block;
+    }
+
+    .nav-inner {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+
+        gap: 4px;
+
+        padding-block: 12px;
+    }
+
+    .nav-link,
+    .nav-group > summary {
+        width: 100%;
+
+        min-height: 48px;
+
+        justify-content: space-between;
+
+        padding: 12px 16px;
+
+        font-size: 1rem;
+    }
+
+    .dropdown-menu {
+        position: static;
+
+        width: 100%;
+        min-width: 0;
+        max-width: none;
+
+        margin-block: 4px 8px;
+
+        box-shadow: none;
+    }
+
+    .dropdown-menu a {
+        min-height: 44px;
+
+        font-size: 0.9375rem;
+    }
+
+
+    /* Hero section */
+
+    .hero-section {
+        min-height: auto;
+
+        padding-block: 40px;
+    }
+
+    .hero-layout {
+        grid-template-columns: minmax(0, 1fr);
+
+        gap: 32px;
+    }
+
+    .hero-content h1 {
+        max-width: none;
+
+        font-size: clamp(1.875rem, 7vw, 2.25rem);
+    }
+
+    .hero-author {
+        font-size: 1.5rem;
+    }
+
+    .hero-profession,
+    .hero-description {
+        font-size: 1rem;
+    }
+
+    .hero-actions {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+
+        gap: 12px;
+    }
+
+    .hero-actions > a {
+        width: 100%;
+    }
+
+    .hero-visual {
+        justify-content: center;
+    }
+
+    .author-photo,
+    .author-photo-placeholder {
+        width: 100%;
+        max-width: 320px;
+    }
+
+
+    /* Main content */
+
+    .section-heading {
+        margin-bottom: 24px;
+    }
+
+    .section-heading h2 {
+        font-size: 1.75rem;
+    }
+
+    .directions-grid,
+    .resource-grid {
+        grid-template-columns: minmax(0, 1fr);
+
+        gap: 16px;
+    }
+
+    .direction-card,
+    .resource-card,
+    .material-card {
+        padding: 20px;
+    }
+
+    .direction-card {
+        min-height: 150px;
+    }
+
+    .content-panel {
+        padding: 20px;
+    }
+
+    .filter-panel {
+        grid-template-columns: minmax(0, 1fr);
+
+        padding: 16px;
+    }
+
+    .material-actions {
+        flex-direction: column;
+    }
+
+    .material-actions > .button {
+        width: 100%;
+    }
+
+
+    /* Video */
+
+    .video-placeholder {
+        padding: 16px;
+
+        min-height: 180px;
+
+        aspect-ratio: auto;
+    }
+
+    .video-placeholder h3 {
+        font-size: 1.75rem;
+    }
+
+
+    /* Search */
+
+    .search-dialog {
+        width: calc(100% - 24px);
+
+        max-width: calc(100% - 24px);
+
+        padding: 16px;
+    }
+
+    .search-dialog-header {
+        flex-wrap: wrap;
+
+        gap: 12px;
+    }
+
+    .search-dialog-header h2 {
+        font-size: 1.5rem;
+    }
+
+    .search-dialog input[type="search"] {
+        font-size: 16px;
+    }
+
+
+    /* Footer */
+
+    .footer-layout {
+        grid-template-columns: minmax(0, 1fr);
+
+        gap: 24px;
+    }
+
+    .footer-brand {
+        grid-column: auto;
+    }
+
+    .site-footer {
+        padding-top: 40px;
+    }
+
+    .footer-bottom {
+        padding: 20px 16px;
+    }
+
+    .back-to-top {
+        right: 12px;
+        bottom: 12px;
+
+        min-height: 44px;
+
+        padding: 10px 14px;
+    }
+
+}
+
+
+/* 07. SMALL MOBILE - 320PX TO 374PX */
+
+@media (max-width: 374px) {
+
+    :root {
+        --container-padding: 12px;
+        --section-padding: 40px;
+    }
+
+    .header-inner {
+        gap: 8px;
+    }
+
+    .brand {
+        flex-basis: 100%;
+    }
+
+    .brand-icon {
+        width: 32px;
+        height: 32px;
+    }
+
+    .brand-text strong {
+        font-size: 1.375rem;
+    }
+
+    .header-actions {
+        margin-left: auto;
+    }
+
+    .hero-content h1 {
+        font-size: 1.875rem;
+    }
+
+    .hero-author {
+        font-size: 1.375rem;
+    }
+
+    .direction-card,
+    .resource-card,
+    .content-panel {
+        padding: 16px;
+    }
+
+    .section-heading h2 {
+        font-size: 1.5rem;
+    }
+
+}
+
+
+/* 08. TOUCH SCREEN SUPPORT */
+
+@media (pointer: coarse) {
+
+    button,
+    summary,
+    .button,
+    .icon-button,
+    .nav-link,
+    .dropdown-menu a,
+    .footer-links a {
+        min-height: 44px;
+    }
+
+    .button,
+    .icon-button {
+        min-width: 44px;
+    }
+
+    .header-actions {
+        gap: 10px;
+    }
+
+}
+
+
+/* 09. INTERACTIVE BOARD MODE */
+
+/*
+   Large touch screens.
+   This is a responsive approximation.
+   Physical screen size cannot be detected
+   reliably using CSS alone.
+*/
+
+@media (min-width: 1440px)
+and (pointer: coarse) {
+
+    :root {
+        --container-max: 1720px;
+        --container-padding: 48px;
+
+        --font-size-base: 1.25rem;
+        --font-size-md: 1.375rem;
+        --font-size-lg: 1.5rem;
+
+        --font-size-hero: 4rem;
+        --font-size-section: 3rem;
+
+        --touch-target: 56px;
+        --button-min-height: 56px;
+        --button-min-width: 56px;
+
+        --section-padding: 80px;
+    }
+
+    .button {
+        min-height: 56px;
+
+        font-size: 1.125rem;
+    }
+
+    .icon-button {
+        width: 56px;
+        height: 56px;
+    }
+
+    .nav-link,
+    .nav-group > summary,
+    .dropdown-menu a {
+        min-height: 56px;
+
+        font-size: 1.125rem;
+    }
+
+    .direction-card h3,
+    .resource-card h3 {
+        font-size: 1.75rem;
+    }
+
+    .direction-card p,
+    .resource-card p {
+        font-size: 1.125rem;
+    }
+
+    .direction-card,
+    .resource-card {
+        padding: 32px;
+    }
+
+    .empty-state {
+        font-size: 1rem;
+    }
+
+    .back-to-top {
+        min-height: 56px;
+    }
+
+}
+
+
+/* 10. LANDSCAPE MOBILE SUPPORT */
+
+@media (max-height: 500px)
+and (orientation: landscape) {
+
+    .site-header {
+        position: relative;
+    }
+
+    html {
+        scroll-padding-top: 16px;
+    }
+
+    .hero-section {
+        min-height: auto;
+
+        padding-block: 32px;
+    }
+
+    .search-dialog {
+        max-height: calc(100dvh - 24px);
+
+        overflow-y: auto;
+    }
+
+}
+
+
+/* 11. SAFE AREA SUPPORT */
+
+@supports (padding: env(safe-area-inset-bottom)) {
+
+    .back-to-top {
+        bottom: calc(
+            16px + env(safe-area-inset-bottom)
+        );
+
+        right: calc(
+            16px + env(safe-area-inset-right)
+        );
+    }
+
+    .footer-bottom {
+        padding-bottom: calc(
+            24px + env(safe-area-inset-bottom)
+        );
+    }
+
+}
+
+
+/* 12. PRINT RESPONSIVE SUPPORT */
+
+@media print {
+
+    .container {
+        max-width: none;
+
+        padding-inline: 0;
+    }
+
+    .hero-layout,
+    .directions-grid,
+    .resource-grid {
+        display: block;
+    }
+
+    .hero-section,
+    .content-section,
+    .directions-section {
+        min-height: auto;
+
+        padding-block: 16px;
+    }
+
+    .direction-card,
+    .resource-card,
+    .content-panel {
+        margin-bottom: 12px;
+
+        break-inside: avoid;
+
+        box-shadow: none;
+    }
+
+}
+
+
+/* END OF RESPONSIVE DESIGN SYSTEM */

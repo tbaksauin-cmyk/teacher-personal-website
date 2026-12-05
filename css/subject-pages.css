@@ -1,0 +1,854 @@
+/* =========================================
+   USTAZ ALEMI
+   SUBJECT PAGES DESIGN SYSTEM
+   Version: 1.0
+   ========================================= */
+
+
+/* 01. SUBJECT PAGE BASE */
+
+.subject-page {
+    min-height: 100vh;
+
+    background: var(--color-background);
+    color: var(--color-foreground);
+}
+
+.subject-page main {
+    min-width: 0;
+}
+
+.subject-page .subject-label {
+    color: var(--subject-color);
+}
+
+.subject-page .section-heading h2::after {
+    background: var(--subject-color);
+}
+
+
+/* 02. BREADCRUMBS */
+
+.breadcrumbs {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    padding-block: 20px;
+
+    color: var(--color-muted-foreground);
+
+    font-size: var(--font-size-sm);
+}
+
+.breadcrumbs a {
+    color: var(--subject-color);
+    font-weight: 500;
+}
+
+.breadcrumbs [aria-current="page"] {
+    color: var(--color-foreground);
+    font-weight: 600;
+}
+
+
+/* 03. SUBJECT HERO */
+
+.subject-page-hero {
+    position: relative;
+
+    padding-block: clamp(40px, 6vw, 80px);
+
+    background: var(--subject-soft);
+
+    border-bottom: 1px solid var(--subject-border);
+}
+
+.subject-hero-layout {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(0, 1fr);
+
+    align-items: center;
+
+    gap: clamp(32px, 5vw, 72px);
+}
+
+.subject-hero-content {
+    min-width: 0;
+}
+
+.subject-hero-content h1 {
+    margin-bottom: 24px;
+
+    color: var(--subject-color);
+
+    font-family: var(--font-heading);
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    font-weight: 700;
+
+    line-height: 1.1;
+}
+
+.subject-hero-description {
+    max-width: 65ch;
+
+    margin-bottom: 24px;
+
+    font-size: var(--font-size-md);
+    line-height: var(--line-height-relaxed);
+}
+
+.subject-hero-content > p:last-of-type {
+    color: var(--color-muted-foreground);
+
+    font-weight: 600;
+}
+
+.subject-hero-content .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 16px;
+}
+
+.subject-hero-content .subject-button {
+    width: auto;
+
+    margin-top: 0;
+}
+
+.subject-page .button-secondary {
+    color: var(--subject-color);
+
+    border-color: var(--subject-color);
+}
+
+
+/* 04. SUBJECT HERO IMAGE */
+
+.subject-hero-image {
+    position: relative;
+
+    min-width: 0;
+
+    overflow: hidden;
+
+    border: 1px solid var(--subject-border);
+    border-radius: var(--radius-xl);
+
+    box-shadow: var(--shadow-lg);
+}
+
+.subject-hero-image img {
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    aspect-ratio: 16 / 9;
+
+    object-fit: cover;
+}
+
+
+/* 05. GRADE SELECTION GRID */
+
+.grade-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(5, minmax(0, 1fr));
+
+    align-items: stretch;
+
+    gap: 20px;
+
+    margin-top: 32px;
+}
+
+
+/* 06. GRADE CARDS */
+
+.grade-card {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    min-width: 0;
+    min-height: 240px;
+
+    padding: 28px 16px;
+
+    background: var(--color-card);
+    color: var(--color-foreground);
+
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+
+    box-shadow: var(--shadow-sm);
+
+    text-align: center;
+    text-decoration: none;
+
+    transition:
+        transform var(--duration-normal) var(--ease-out),
+        border-color var(--duration-fast) ease,
+        background-color var(--duration-fast) ease;
+}
+
+.grade-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 88px;
+    height: 88px;
+
+    margin-bottom: 20px;
+
+    background: var(--subject-soft);
+    color: var(--subject-color);
+
+    border: 1px solid var(--subject-border);
+    border-radius: var(--radius-lg);
+
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    font-weight: 700;
+
+    line-height: 1;
+}
+
+.grade-card h3 {
+    margin-bottom: 12px;
+
+    color: var(--subject-color);
+
+    font-size: var(--font-size-xl);
+}
+
+.grade-card p {
+    margin-bottom: 16px;
+
+    color: var(--color-muted-foreground);
+
+    font-size: var(--font-size-sm);
+}
+
+.grade-arrow {
+    display: block;
+
+    margin-top: auto;
+
+    color: var(--subject-color);
+
+    font-size: 1.75rem;
+
+    transition:
+        transform var(--duration-normal) var(--ease-out);
+}
+
+.grade-card:focus-visible {
+    outline: 3px solid var(--subject-color);
+    outline-offset: 4px;
+}
+
+.grade-card:active {
+    transform: scale(0.98);
+}
+
+
+/* 07. GRADE SECTIONS */
+
+.grade-section {
+    background: var(--color-background);
+}
+
+.grade-section:target {
+    background: var(--subject-soft);
+}
+
+.grade-section .section-heading h2 {
+    color: var(--subject-color);
+}
+
+.grade-section > .container > .button {
+    margin-top: 24px;
+}
+
+
+/* 08. QUARTER GRID */
+
+.quarter-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    align-items: start;
+
+    gap: 20px;
+
+    margin-block: 24px;
+}
+
+
+/* 09. QUARTER CARDS */
+
+.quarter-card {
+    min-width: 0;
+
+    background: var(--color-card);
+
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+
+    box-shadow: var(--shadow-sm);
+
+    overflow: hidden;
+}
+
+.quarter-card > summary {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 16px;
+
+    min-height: 72px;
+
+    padding: 20px 24px;
+
+    color: var(--color-foreground);
+
+    font-size: var(--font-size-md);
+    font-weight: 600;
+
+    list-style: none;
+
+    cursor: pointer;
+
+    transition:
+        background-color var(--duration-fast) ease,
+        color var(--duration-fast) ease;
+}
+
+.quarter-card > summary::-webkit-details-marker {
+    display: none;
+}
+
+.quarter-card > summary::after {
+    content: "";
+
+    flex-shrink: 0;
+
+    width: 10px;
+    height: 10px;
+
+    border-right: 2px solid var(--subject-color);
+    border-bottom: 2px solid var(--subject-color);
+
+    transform: rotate(45deg);
+
+    transition:
+        transform var(--duration-dropdown) var(--ease-out);
+}
+
+.quarter-card[open] {
+    border-color: var(--subject-color);
+}
+
+.quarter-card[open] > summary {
+    background: var(--subject-soft);
+
+    color: var(--subject-color);
+
+    border-bottom: 1px solid var(--subject-border);
+}
+
+.quarter-card[open] > summary::after {
+    transform: rotate(225deg);
+}
+
+.quarter-card > summary:focus-visible {
+    outline: 3px solid var(--subject-color);
+    outline-offset: -4px;
+}
+
+.quarter-card > .empty-state {
+    margin: 16px;
+}
+
+
+/* 10. QUARTER CONTENT */
+
+.quarter-content {
+    display: grid;
+
+    gap: 12px;
+
+    padding: 20px;
+}
+
+.quarter-content h3 {
+    color: var(--subject-color);
+}
+
+.quarter-content .material-card {
+    box-shadow: none;
+}
+
+
+/* 11. RESOURCE CATEGORY CARDS */
+
+.subject-page .resource-card {
+    border-top: 3px solid var(--subject-color);
+}
+
+.subject-page .resource-card h3 {
+    color: var(--subject-color);
+}
+
+.subject-page .resource-card > a {
+    color: var(--subject-color);
+}
+
+.subject-page .resource-card > p {
+    overflow-wrap: anywhere;
+}
+
+
+/* 12. MATERIAL FILE LIST */
+
+.material-list {
+    display: grid;
+
+    gap: 12px;
+
+    margin: 0;
+    padding: 0;
+
+    list-style: none;
+}
+
+.material-list li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+    gap: 16px;
+
+    margin: 0;
+    padding: 16px;
+
+    background: var(--color-surface);
+
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+}
+
+.material-list a {
+    color: var(--subject-color);
+
+    font-weight: 600;
+}
+
+
+/* 13. SUBJECT VIDEO COMPONENT */
+
+.subject-page .video-placeholder {
+    background: var(--subject-hover);
+    color: var(--subject-text);
+
+    border-color: var(--subject-color);
+}
+
+.subject-page .video-placeholder h3,
+.subject-page .video-placeholder p {
+    color: var(--subject-text);
+}
+
+
+/* 14. SUBJECT BACK TO TOP */
+
+.subject-page .back-to-top {
+    background: var(--subject-color);
+    color: var(--subject-text);
+
+    border-color: var(--subject-color);
+}
+
+
+/* 15. DESKTOP HOVER EFFECTS */
+
+@media (hover: hover) and (pointer: fine) {
+
+    .grade-card:hover {
+        transform: translateY(-4px);
+
+        border-color: var(--subject-color);
+
+        text-decoration: none;
+    }
+
+    .grade-card:hover .grade-arrow {
+        transform: translateX(4px);
+    }
+
+    .quarter-card > summary:hover {
+        background: var(--subject-soft);
+        color: var(--subject-color);
+    }
+
+    .subject-page .button-secondary:hover {
+        background: var(--subject-color);
+        color: var(--subject-text);
+    }
+
+    .subject-page .back-to-top:hover {
+        background: var(--subject-hover);
+        color: var(--subject-text);
+    }
+
+}
+
+
+/* 16. DARK THEME SUPPORT */
+
+html[data-theme="dark"] .subject-page-hero {
+    background: var(--subject-soft);
+}
+
+html[data-theme="dark"] .grade-card,
+html[data-theme="dark"] .quarter-card {
+    background: var(--color-card);
+
+    border-color: var(--subject-border);
+}
+
+html[data-theme="dark"] .grade-card:hover,
+html[data-theme="dark"] .quarter-card[open] {
+    border-color: var(--subject-color);
+}
+
+html[data-theme="dark"] .grade-number {
+    background: var(--subject-soft);
+    color: var(--subject-color);
+}
+
+html[data-theme="dark"] .quarter-card[open] > summary {
+    background: var(--subject-soft);
+}
+
+html[data-theme="dark"] .subject-page .video-placeholder {
+    background: var(--subject-soft);
+}
+
+html[data-theme="dark"] .subject-page .video-placeholder h3 {
+    color: var(--subject-color);
+}
+
+html[data-theme="dark"] .subject-page .video-placeholder p {
+    color: var(--color-foreground);
+}
+
+
+/* 17. LAPTOP SUPPORT */
+
+@media (min-width: 1024px)
+and (max-width: 1439px) {
+
+    .grade-grid {
+        gap: 16px;
+    }
+
+    .grade-card {
+        padding: 24px 12px;
+    }
+
+    .grade-number {
+        width: 72px;
+        height: 72px;
+
+        font-size: 2.5rem;
+    }
+
+}
+
+
+/* 18. TABLET SUPPORT */
+
+@media (min-width: 768px)
+and (max-width: 1023px) {
+
+    .subject-hero-layout {
+        gap: 24px;
+    }
+
+    .subject-hero-content h1 {
+        font-size: 2.75rem;
+    }
+
+    .grade-grid {
+        grid-template-columns:
+            repeat(3, minmax(0, 1fr));
+    }
+
+    .grade-card {
+        min-height: 220px;
+    }
+
+    .quarter-grid {
+        gap: 16px;
+    }
+
+}
+
+
+/* 19. MOBILE SUPPORT */
+
+@media (max-width: 767px) {
+
+    .breadcrumbs {
+        padding-block: 16px;
+
+        font-size: 0.75rem;
+    }
+
+    .subject-page-hero {
+        padding-block: 32px;
+    }
+
+    .subject-hero-layout {
+        grid-template-columns: minmax(0, 1fr);
+
+        gap: 24px;
+    }
+
+    .subject-hero-content h1 {
+        font-size: clamp(2rem, 8vw, 3rem);
+    }
+
+    .subject-hero-description {
+        font-size: 1rem;
+    }
+
+    .subject-hero-content .hero-actions {
+        flex-direction: column;
+    }
+
+    .subject-hero-content .hero-actions > a {
+        width: 100%;
+    }
+
+    .subject-hero-image {
+        border-radius: var(--radius-lg);
+    }
+
+    .grade-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 12px;
+    }
+
+    .grade-card {
+        min-height: 200px;
+
+        padding: 20px 12px;
+    }
+
+    .grade-number {
+        width: 64px;
+        height: 64px;
+
+        margin-bottom: 12px;
+
+        font-size: 2.25rem;
+    }
+
+    .grade-card h3 {
+        font-size: 1.125rem;
+    }
+
+    .grade-card p {
+        font-size: 0.8125rem;
+    }
+
+    .quarter-grid {
+        grid-template-columns: minmax(0, 1fr);
+
+        gap: 12px;
+    }
+
+    .quarter-card > summary {
+        min-height: 60px;
+
+        padding: 16px;
+    }
+
+    .quarter-content {
+        padding: 16px;
+    }
+
+    .grade-section > .container > .button {
+        width: 100%;
+    }
+
+}
+
+
+/* 20. SMALL MOBILE SUPPORT */
+
+@media (max-width: 374px) {
+
+    .grade-grid {
+        gap: 8px;
+    }
+
+    .grade-card {
+        padding: 16px 8px;
+    }
+
+    .grade-card h3 {
+        font-size: 1rem;
+    }
+
+    .grade-card p {
+        font-size: 0.75rem;
+    }
+
+}
+
+
+/* 21. INTERACTIVE BOARD SUPPORT */
+
+@media (min-width: 1440px)
+and (pointer: coarse) {
+
+    .grade-card {
+        min-height: 280px;
+
+        padding: 32px 20px;
+    }
+
+    .grade-number {
+        width: 100px;
+        height: 100px;
+
+        font-size: 3.5rem;
+    }
+
+    .grade-card h3 {
+        font-size: 1.75rem;
+    }
+
+    .grade-card p {
+        font-size: 1.125rem;
+    }
+
+    .quarter-card > summary {
+        min-height: 84px;
+
+        font-size: 1.5rem;
+    }
+
+    .subject-page .button {
+        min-height: 64px;
+    }
+
+}
+
+
+/* 22. REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .grade-card,
+    .grade-arrow,
+    .quarter-card > summary,
+    .quarter-card > summary::after {
+        transition: none !important;
+    }
+
+    .grade-card:hover,
+    .grade-card:active,
+    .grade-card:hover .grade-arrow {
+        transform: none !important;
+    }
+
+}
+
+
+/* 23. HIGH CONTRAST SUPPORT */
+
+@media (forced-colors: active) {
+
+    .grade-card,
+    .grade-number,
+    .quarter-card,
+    .subject-hero-image {
+        border: 1px solid ButtonText;
+    }
+
+    .quarter-card > summary::after {
+        border-color: ButtonText;
+    }
+
+}
+
+
+/* 24. PRINT SUPPORT */
+
+@media print {
+
+    .subject-page-hero,
+    .grade-section,
+    .grade-card,
+    .quarter-card {
+        background: #FFFFFF !important;
+        color: #000000 !important;
+
+        box-shadow: none !important;
+    }
+
+    .grade-grid,
+    .quarter-grid {
+        display: block;
+    }
+
+    .grade-card,
+    .quarter-card {
+        min-height: auto;
+
+        margin-bottom: 12px;
+
+        break-inside: avoid;
+    }
+
+    .grade-number {
+        background: #FFFFFF !important;
+        color: #000000 !important;
+    }
+
+    .subject-page .hero-actions,
+    .grade-arrow,
+    .breadcrumbs,
+    .grade-section .button {
+        display: none !important;
+    }
+
+}
+
+
+/* END OF SUBJECT PAGES DESIGN SYSTEM */
