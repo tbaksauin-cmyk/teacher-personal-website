@@ -1,0 +1,33 @@
+/* Signature editorial v2 — DesignLab */
+.site-header .container,#home .container,#directions .container {width:100%;max-width:1500px;padding-inline:clamp(20px,5vw,80px);}
+.site-header .brand-text strong{font-size:clamp(22px,2vw,30px)}
+.site-header .nav-link,.site-header .nav-group>summary{font-size:16px;min-height:44px}
+#home.hero-section{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 85% 40%,#624925 0%,#30271e 35%,#171512 72%);color:#fff;padding-block:clamp(36px,5vw,76px);min-height:0}
+#home.hero-section::before{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none;background:url('../images/signature-orbits.svg') center right/cover no-repeat;opacity:.55}
+#home .hero-layout{grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(24px,5vw,80px);align-items:center}
+#home .hero-content h1{font-size:clamp(40px,4.6vw,72px);line-height:1.08;max-width:20ch;color:#fff;margin-bottom:28px}
+#home .gold-text,#home .eyebrow{color:#f0cf82}
+#home .hero-author{color:#fff;font-size:clamp(25px,2.4vw,36px)}
+#home .hero-profession,#home .hero-description{color:#eee5d8;font-size:clamp(16px,1.3vw,19px);line-height:1.65}
+#home .hero-visual{position:relative;padding:0;min-width:0;isolation:isolate}
+#home .author-photo{display:block;width:100%;max-width:460px;height:auto;aspect-ratio:3/4;object-fit:contain;object-position:center;border:1px solid #e8c77d;border-radius:12px;box-shadow:0 20px 65px #0005;filter:none;clip-path:none;mask:none}
+#home .hero-actions .button{min-height:48px;font-size:16px;transition:transform 160ms ease-out,background-color 160ms ease-out}
+#home .button-primary{background:#e8c77d;color:#21190d;border-color:#e8c77d}
+#home .button-secondary{background:transparent;color:#fff;border-color:#e8c77d}
+#directions{padding-block:clamp(48px,6vw,88px)}
+#directions .section-heading{max-width:none;text-align:left;margin-inline:0}
+#directions .section-heading h2{font-size:clamp(32px,4vw,48px)}
+#directions .directions-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+#directions .direction-card{position:relative;min-height:170px;padding:24px;border-radius:14px;border-top:2px solid #a16207;transition:transform 160ms ease-out,border-color 160ms ease-out;overflow:hidden}
+#directions .direction-card:first-child{grid-column:span 2;background:#22352d;color:#fff;border-color:#a9c4a2}
+#directions .direction-card:first-child :is(h3,p,.card-number){color:#fff}
+.signature-science-pair{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:18px}
+.signature-science-pair img{width:100%;height:clamp(90px,12vw,170px);object-fit:cover;border-radius:8px}
+#directions .direction-card h3{font-size:26px;line-height:1.2}
+#directions .direction-card p{font-size:16px;line-height:1.55}
+#directions .direction-card:last-child{grid-column:span 2}
+#home a:focus-visible,#directions a:focus-visible{outline:3px solid #e8c77d;outline-offset:4px}
+@media(hover:hover) and (pointer:fine){#directions .direction-card:hover{transform:translateY(-2px);border-color:#d4af37}#home .hero-actions .button:hover{transform:translateY(-2px)}}
+@media(max-width:900px){#home .hero-layout{grid-template-columns:1fr;gap:32px}#home .author-photo{max-width:400px}#directions .directions-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){#home .hero-content h1{font-size:clamp(32px,8vw,44px)}#directions .directions-grid{grid-template-columns:1fr}#directions .direction-card:first-child,#directions .direction-card:last-child{grid-column:auto}}
+@media(prefers-reduced-motion:reduce){#home .hero-actions .button,#directions .direction-card{transition:none;transform:none!important}}
