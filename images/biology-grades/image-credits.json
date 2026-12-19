@@ -1,0 +1,82 @@
+[
+  {
+    "file": "grade-7-left.jpg",
+    "topic": "fern leaves",
+    "author": "<a href=\"//commons.wikimedia.org/wiki/User:Vitaium\" title=\"User:Vitaium\">Vitaium</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Monarch_fern_sori.jpeg"
+  },
+  {
+    "file": "grade-7-right.jpg",
+    "topic": "plant cells microscope",
+    "author": "<a href=\"//commons.wikimedia.org/wiki/User:Des_Callaghan\" title=\"User:Des Callaghan\">Des_Callaghan</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bryum_capillare_leaf_cells.jpg"
+  },
+  {
+    "file": "grade-8-left.jpg",
+    "topic": "human heart anatomy",
+    "author": "<a href=\"//commons.wikimedia.org/wiki/User:Jebulon\" title=\"User:Jebulon\">Jebulon</a>",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Human_heart_male_adult_autopsy.jpg"
+  },
+  {
+    "file": "grade-8-right.jpg",
+    "topic": "neuron microscopy",
+    "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/75834543@N06\">ZEISS Microscopy</a> from Germany",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rat_primary_cortical_neuron_culture,_deconvolved_z-stack_overlay_(30614937102).jpg"
+  },
+  {
+    "file": "grade-9-left.jpg",
+    "topic": "mitosis microscopy",
+    "author": "Al-Janabi S, van Slooten H-J, Visser M, van der Ploeg T, van Diest PJ, Jiwa M",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mitosis_appearances_in_breast_cancer.jpg"
+  },
+  {
+    "file": "grade-9-right.jpg",
+    "topic": "chromosomes microscopy",
+    "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Korinna&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Korinna (page does not exist)\">Korinna</a>",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Human_chromosomes_under_the_microscope_04.jpg"
+  },
+  {
+    "file": "grade-10-left.png",
+    "topic": "mitochondria electron micrograph",
+    "author": "Lu Y, Aitken RJ, Lin M",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_transmission_electron_micrograph_showing_a_primary_spermatocyte_at_late_zygotene-early_pachytene_stage_of_the_first_meiotic_division.png"
+  },
+  {
+    "file": "grade-10-right.jpg",
+    "topic": "protein molecular structure",
+    "author": "Wang K, Xuan Z, Liu X, Zheng M, Yang C and Wang H",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Molecular_structure_of_the_ADAM17_protein.jpg"
+  },
+  {
+    "file": "grade-11-left.jpg",
+    "topic": "DNA molecular structure",
+    "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Francescakb&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Francescakb (page does not exist)\">Francescakb</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:DNA_molecular_structure,_showing_individual_nucleotides_and_bonds.jpg"
+  },
+  {
+    "file": "grade-11-right.jpg",
+    "topic": "biotechnology laboratory",
+    "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Ishtiaquebioinfo&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Ishtiaquebioinfo (page does not exist)\">Ishtiaquebioinfo</a>",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bioinformatics_Division,_National_Institute_of_Biotechnology_(NIB)_laboratory.jpg"
+  }
+]
