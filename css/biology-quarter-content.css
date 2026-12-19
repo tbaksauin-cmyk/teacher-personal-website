@@ -1,0 +1,264 @@
+
+/* USTAZ ALEMI - LESSON CATALOG V1 */
+
+.subject-biology .quarter-card:has(> .bqc-content)
+> .quarter-content {
+    display: none !important;
+}
+
+.subject-biology .quarter-card > .empty-state[hidden],
+.subject-biology .lc-lesson[hidden] {
+    display: none !important;
+}
+
+.subject-biology .quarter-grid > .quarter-card[open] {
+    grid-column: 1 / -1;
+}
+
+.subject-biology .bqc-count {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 30px;
+    min-height: 30px;
+    padding: 4px 8px;
+    border: 1px solid currentColor;
+    border-radius: 7px;
+    font-size: 14px;
+}
+
+.subject-biology .lc-catalog {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+    padding: 22px;
+    min-width: 0;
+}
+
+.subject-biology .lc-header h3 {
+    margin: 0 0 6px;
+    font-size: 24px;
+    color: var(--color-foreground);
+}
+
+.subject-biology .lc-status {
+    font-size: 14px;
+    color: var(--color-muted-foreground);
+}
+
+.subject-biology .lc-search {
+    width: 100%;
+    min-height: 46px;
+    padding: 12px 16px;
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+    background: var(--color-background);
+    color: var(--color-foreground);
+    font-size: 16px;
+}
+
+.subject-biology .lc-list {
+    display: grid;
+    gap: 8px;
+}
+
+.subject-biology .lc-lesson {
+    min-width: 0;
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+    background: var(--color-card);
+    overflow: hidden;
+}
+
+.subject-biology .lc-summary {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    min-height: 58px;
+    cursor: pointer;
+    list-style: none;
+    color: var(--color-foreground);
+}
+
+.subject-biology .lc-summary::-webkit-details-marker {
+    display: none;
+}
+
+.subject-biology .lc-summary::after {
+    content: "";
+    width: 9px;
+    height: 9px;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: rotate(45deg);
+    flex-shrink: 0;
+    margin: 0 6px;
+}
+
+.subject-biology .lc-lesson[open] > .lc-summary {
+    background: var(--subject-soft);
+}
+
+.subject-biology .lc-lesson[open] > .lc-summary::after {
+    transform: rotate(225deg);
+}
+
+.subject-biology .lc-number {
+    display: grid;
+    place-items: center;
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+    border-radius: 8px;
+    background: #344d40;
+    color: white;
+    font-weight: 700;
+}
+
+.subject-biology .lc-title {
+    flex: 1;
+    min-width: 0;
+    font-size: 16px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.subject-biology .lc-count {
+    font-size: 13px;
+    color: var(--color-muted-foreground);
+}
+
+.subject-biology .lc-body {
+    display: grid;
+    gap: 10px;
+    padding: 14px;
+    border-top: 1px solid var(--color-border);
+}
+
+.subject-biology .lc-material-wrap {
+    padding: 12px;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+}
+
+.subject-biology .lc-material {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.subject-biology .lc-type {
+    color: white;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.subject-biology .lc-info {
+    flex: 1;
+    min-width: 120px;
+    display: grid;
+    gap: 4px;
+    overflow-wrap: anywhere;
+}
+
+.subject-biology .lc-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.subject-biology .lc-button {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 8px 14px;
+    background: #344d40;
+    color: white;
+    border-radius: 7px;
+    text-decoration: none;
+}
+
+.subject-biology .lc-button:hover {
+    background: #216b4b;
+    color: white;
+}
+
+.subject-biology .lc-player {
+    margin-top: 12px;
+}
+
+.subject-biology .lc-player > summary {
+    cursor: pointer;
+    padding: 12px;
+    font-weight: 600;
+}
+
+.subject-biology .lc-video {
+    display: block;
+    width: 100%;
+    max-height: 480px;
+    aspect-ratio: 16 / 9;
+    background: #111;
+    border-radius: 8px;
+}
+
+.subject-biology .lc-empty {
+    padding: 18px;
+    border: 1px dashed var(--color-border);
+    border-radius: 8px;
+}
+
+.subject-biology .lc-catalog :focus-visible {
+    outline: 3px solid #b8860b;
+    outline-offset: 3px;
+}
+
+@media (max-width: 767px) {
+    .subject-biology .lc-catalog {
+        padding: 12px;
+    }
+
+    .subject-biology .lc-summary {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .subject-biology .lc-title {
+        font-size: 15px;
+    }
+
+    .subject-biology .lc-actions {
+        width: 100%;
+    }
+}
+
+/* END LESSON CATALOG V1 */
+
+
+/* CATALOG SEARCH V3 */
+
+.subject-biology .lc-no-results {
+    padding: 24px 16px;
+    text-align: center;
+    border: 1px dashed var(--color-border);
+    border-radius: 10px;
+    background: var(--color-background);
+    color: var(--color-muted-foreground);
+    font-size: 16px;
+}
+
+.subject-biology .lc-no-results[hidden] {
+    display: none !important;
+}
+
+.subject-biology .lc-search:focus {
+    border-color: var(--subject-color);
+    outline: 2px solid var(--subject-color);
+    outline-offset: 2px;
+}
+
+/* END CATALOG SEARCH V3 */

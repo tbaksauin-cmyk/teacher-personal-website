@@ -1,0 +1,219 @@
+/* USTAZ ALEMI — BIOLOGY SCIENCE V1 */
+
+.subject-biology .grade-section .section-heading {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    min-height: 180px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.subject-biology .grade-section .section-heading::before,
+.subject-biology .grade-section .section-heading::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 30%;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.subject-biology .grade-section .section-heading::before {
+    left: 0;
+    background-image: var(--science-left);
+    mask-image: linear-gradient(to right, black 50%, transparent);
+}
+
+.subject-biology .grade-section .section-heading::after {
+    right: 0;
+    background-image: var(--science-right);
+    mask-image: linear-gradient(to left, black 50%, transparent);
+}
+
+#grade-7 {
+    --science-left: url("../images/biology-grades/grade-7-left.webp");
+    --science-right: url("../images/biology-grades/grade-7-right.webp");
+}
+
+#grade-8 {
+    --science-left: url("../images/biology-grades/grade-8-left.webp");
+    --science-right: url("../images/biology-grades/grade-8-right.webp");
+}
+
+#grade-9 {
+    --science-left: url("../images/biology-grades/grade-9-left.webp");
+    --science-right: url("../images/biology-grades/grade-9-right.webp");
+}
+
+#grade-10 {
+    --science-left: url("../images/biology-grades/grade-10-left.webp");
+    --science-right: url("../images/biology-grades/grade-10-right.webp");
+}
+
+#grade-11 {
+    --science-left: url("../images/biology-grades/grade-11-left.webp");
+    --science-right: url("../images/biology-grades/grade-11-right.webp");
+}
+
+@media (max-width: 767px) {
+    .subject-biology .grade-section .section-heading {
+        min-height: 150px;
+    }
+
+    .subject-biology .grade-section .section-heading::before,
+    .subject-biology .grade-section .section-heading::after {
+        width: 25%;
+        opacity: 0.65;
+    }
+}
+
+@media print {
+    .subject-biology .grade-section .section-heading::before,
+    .subject-biology .grade-section .section-heading::after {
+        display: none;
+    }
+}
+
+/* END — BIOLOGY SCIENCE V1 */
+/* BIO SCIENCE IMAGE PATHS */
+#grade-7 { --science-left: url("../images/biology-grades/grade-7-left.jpg"); }
+#grade-7 { --science-right: url("../images/biology-grades/grade-7-right.jpg"); }
+#grade-8 { --science-left: url("../images/biology-grades/grade-8-left.jpg"); }
+#grade-8 { --science-right: url("../images/biology-grades/grade-8-right.jpg"); }
+#grade-9 { --science-left: url("../images/biology-grades/grade-9-left.jpg"); }
+#grade-9 { --science-right: url("../images/biology-grades/grade-9-right.jpg"); }
+#grade-10 { --science-left: url("../images/biology-grades/grade-10-left.png"); }
+#grade-10 { --science-right: url("../images/biology-grades/grade-10-right.jpg"); }
+#grade-11 { --science-left: url("../images/biology-grades/grade-11-left.jpg"); }
+#grade-11 { --science-right: url("../images/biology-grades/grade-11-right.jpg"); }
+/* BIO QUARTER SCIENCE V1 */
+#grade-7 .quarter-card:nth-child(1) { --quarter-image: url("../images/biology-grades/grade-7-q1.png"); }
+#grade-7 .quarter-card:nth-child(2) { --quarter-image: url("../images/biology-grades/grade-7-q2.jpg"); }
+#grade-7 .quarter-card:nth-child(3) { --quarter-image: url("../images/biology-grades/grade-7-q3.png"); }
+#grade-7 .quarter-card:nth-child(4) { --quarter-image: url("../images/biology-grades/grade-7-q4.jpg"); }
+#grade-8 .quarter-card:nth-child(1) { --quarter-image: url("../images/biology-grades/grade-8-q1.png"); }
+#grade-8 .quarter-card:nth-child(2) { --quarter-image: url("../images/biology-grades/grade-8-q2.jpg"); }
+#grade-8 .quarter-card:nth-child(3) { --quarter-image: url("../images/biology-grades/grade-8-q3.jpg"); }
+#grade-8 .quarter-card:nth-child(4) { --quarter-image: url("../images/biology-grades/grade-8-q4.jpg"); }
+#grade-9 .quarter-card:nth-child(1) { --quarter-image: url("../images/biology-grades/grade-9-q1.jpg"); }
+#grade-9 .quarter-card:nth-child(2) { --quarter-image: url("../images/biology-grades/grade-9-q2.png"); }
+#grade-9 .quarter-card:nth-child(3) { --quarter-image: url("../images/biology-grades/grade-9-q3.jpg"); }
+#grade-9 .quarter-card:nth-child(4) { --quarter-image: url("../images/biology-grades/grade-9-q4.jpg"); }
+#grade-10 .quarter-card:nth-child(1) { --quarter-image: url("../images/biology-grades/grade-10-q1.jpg"); }
+#grade-10 .quarter-card:nth-child(2) { --quarter-image: url("../images/biology-grades/grade-10-q2.png"); }
+#grade-10 .quarter-card:nth-child(3) { --quarter-image: url("../images/biology-grades/grade-10-q3.jpg"); }
+#grade-10 .quarter-card:nth-child(4) { --quarter-image: url("../images/biology-grades/grade-10-q4.webp"); }
+#grade-11 .quarter-card:nth-child(1) { --quarter-image: url("../images/biology-grades/grade-11-q1.jpg"); }
+#grade-11 .quarter-card:nth-child(2) { --quarter-image: url("../images/biology-grades/grade-11-q2.jpg"); }
+#grade-11 .quarter-card:nth-child(3) { --quarter-image: url("../images/biology-grades/grade-11-q3.jpg"); }
+#grade-11 .quarter-card:nth-child(4) { --quarter-image: url("../images/biology-grades/grade-11-q4.jpg"); }
+
+.subject-biology .grade-section .quarter-card > summary {
+    min-height: 110px;
+    isolation: isolate;
+    overflow: hidden;
+}
+
+.subject-biology .grade-section .quarter-card > summary::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 0 auto;
+    width: 48%;
+    background-image: var(--quarter-image, none);
+    background-size: cover;
+    background-position: center;
+    mask-image: linear-gradient(to left, black 35%, transparent);
+    opacity: 0.85;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.subject-biology .grade-section .quarter-card > summary::after {
+    position: relative;
+    z-index: 1;
+    filter: drop-shadow(0 1px 2px #0005);
+}
+
+.subject-biology .grade-section .quarter-card[open] > summary::before {
+    opacity: 0.25;
+}
+
+@media (hover: hover) {
+    .subject-biology .grade-section .quarter-card > summary:hover::before {
+        opacity: 0.25;
+    }
+}
+
+@media (max-width: 767px) {
+    .subject-biology .grade-section .quarter-card > summary {
+        min-height: 90px;
+    }
+    .subject-biology .grade-section .quarter-card > summary::before {
+        width: 42%;
+    }
+}
+
+@media print {
+    .subject-biology .grade-section .quarter-card > summary::before {
+        display: none;
+    }
+}
+/* BIO SCIENCE POLISH V2 */
+
+.subject-biology .grade-section {
+    padding-block: 36px;
+    scroll-margin-top: 220px;
+}
+
+.subject-biology .grade-section .quarter-card > summary::after {
+    width: 12px;
+    height: 12px;
+    border-color: #ffffff;
+    filter: drop-shadow(0 1px 3px #000);
+}
+
+.subject-biology .grade-section .quarter-card > summary::before {
+    width: 42%;
+    opacity: 0.8;
+    mask-image: linear-gradient(
+        to left,
+        transparent 0%,
+        black 20%,
+        black 45%,
+        transparent 100%
+    );
+}
+
+.subject-biology .grade-section .quarter-card[open] > summary::before {
+    opacity: 0.55;
+}
+
+.subject-biology .grade-section .quarter-card[open] > summary::after {
+    border-color: #17221e;
+    filter: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .subject-biology .grade-section .quarter-card > summary:hover::after {
+        border-color: #17221e;
+        filter: none;
+    }
+}
+
+@media (max-width: 767px) {
+    .subject-biology .grade-section {
+        padding-block: 28px;
+    }
+}
+
+/* END BIO SCIENCE POLISH V2 */
+/* BIO IMAGE IMPROVEMENT V2 */
+#grade-7 .quarter-card:nth-child(1) { --quarter-image: url("../images/biology-grades/grade-7-q1-v2.jpg"); }
+#grade-7 .quarter-card:nth-child(3) { --quarter-image: url("../images/biology-grades/grade-7-q3-v2.jpg"); }

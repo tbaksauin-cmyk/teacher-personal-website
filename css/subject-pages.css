@@ -411,7 +411,7 @@
 /* 11. RESOURCE CATEGORY CARDS */
 
 .subject-page .resource-card {
-    border-top: 3px solid var(--subject-color);
+    border-top: 1px solid var(--subject-color);
 }
 
 .subject-page .resource-card h3 {
@@ -852,3 +852,4 @@ and (pointer: coarse) {
 
 
 /* END OF SUBJECT PAGES DESIGN SYSTEM */
+/* USTAZ BRAND SUBJECT V1 */ .header-inner .brand{display:flex;align-items:center;gap:20px}.header-inner .brand-text strong{font-size:clamp(24px,3vw,44px);color:#e8c779;line-height:1.15}.header-inner .brand-text span{font-size:14px;color:#eee3ce}@media(max-width:600px){.header-inner .brand{gap:10px}.header-inner .brand img{width:76px!important}.header-inner .brand-text strong{font-size:22px}.header-inner .brand-text span{font-size:10px}}
