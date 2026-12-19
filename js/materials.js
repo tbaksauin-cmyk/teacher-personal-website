@@ -15,6 +15,7 @@
     const TYPE_LABELS = {
 
         "lesson-plan": "ҚМЖ",
+        "worksheet": "Жұмыс парағы",
         "calendar-plan": "КТЖ",
         "presentation": "Презентация",
         "bjb": "БЖБ",
@@ -110,6 +111,7 @@
         const aliases = {
 
             "қмж": "lesson-plan",
+            "жұмыс парағы": "worksheet",
             "ктж": "calendar-plan",
             "презентация": "presentation",
             "бжб": "bjb",
@@ -224,7 +226,41 @@
 
             url: url,
 
-            createdAt: clean(item.createdAt)
+            createdAt: clean(item.createdAt),
+
+            /* CURRICULUM MATERIAL FIELDS V1 */
+
+            lessonId: clean(item.lessonId),
+
+            lessonTitle: clean(item.lessonTitle),
+
+            lessonNumber:
+                Number.isInteger(Number(item.lessonNumber)) &&
+                Number(item.lessonNumber) > 0
+                    ? Number(item.lessonNumber)
+                    : null,
+
+            materialGroupId:
+                clean(item.materialGroupId) ||
+                clean(item.id),
+
+            version:
+                Number.isInteger(Number(item.version)) &&
+                Number(item.version) > 0
+                    ? Number(item.version)
+                    : 1,
+
+            status:
+                ["active", "archived", "draft", "alternative"]
+                    .includes(clean(item.status))
+                    ? clean(item.status)
+                    : "active",
+
+            updatedAt: clean(item.updatedAt),
+
+            archivedAt: clean(item.archivedAt),
+
+            fileHash: clean(item.fileHash)
 
         };
 
@@ -662,6 +698,31 @@
                     normalizeMaterial(item);
 
                 if (normalized) {
+
+                    /* MATERIAL PROTECTION V1 */
+
+                    const existing = unique.get(
+                        normalized.id
+                    );
+
+                    if (existing) {
+
+                        if (
+                            JSON.stringify(existing) ===
+                            JSON.stringify(normalized)
+                        ) {
+                            console.info(
+                                "Duplicate material skipped:",
+                                normalized.id
+                            );
+                            return;
+                        }
+
+                        throw new Error(
+                            "Material ID conflict: " +
+                            normalized.id
+                        );
+                    }
 
                     unique.set(
                         normalized.id,

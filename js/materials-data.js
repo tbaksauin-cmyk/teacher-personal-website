@@ -3,12 +3,15 @@ window.USTAZ_MATERIALS = [
     "id": "biology-8-q2-neuron-video",
     "title": "Нейрондардың түрлері мен қызметтері",
     "subject": "biology",
-    "grade": 8,
+    "grade": 9,
     "quarter": 2,
     "type": "video",
     "url": "https://tbaksauin-cmyk.github.io/teacher-personal-website/materials/NeuronLesson_Voice.mp4",
     "description": "Нейрондар, глиальды жасушалар, миелин қабығы және синапстар туралы ғылыми бейнесабақ.",
-    "keywords": "нейрон, аксон, дендрит, миелин, синапс"
+    "keywords": "нейрон, аксон, дендрит, миелин, синапс",
+    "lessonId": "biology-9-general-q2-7",
+    "lessonNumber": 7,
+    "track": "general"
   },
   {
     "subject": "biology",
@@ -20,6 +23,55 @@ window.USTAZ_MATERIALS = [
     "keywords": "Қантамырлар, артерия, вена, қылтамыр, қанайналым, жүрек",
     "id": "baf276a9fb3d415c9802010a73118ee6",
     "url": "https://tbaksauin-cmyk.github.io/teacher-personal-website/materials/172682e46f2c469791043a59aa75172a.docx",
-    "format": "DOCX"
+    "format": "DOCX",
+    "lessonId": "biology-8-general-q2-9",
+    "lessonNumber": 9,
+    "track": "general"
+  },
+  {
+    "subject": "biology",
+    "grade": 8,
+    "quarter": 2,
+    "track": "general",
+    "lessonId": "biology-8-general-q2-13",
+    "id": "0881b9ef31304f3eb3f762e5a8703224",
+    "type": "lesson-plan",
+    "title": "Тыныс алу және тыныс шығару механизмі. Кеуде қуысының құрылысы. Тыныс алуға және тыныс шығаруға қатысатын бұлшықеттер. Тыныс алу және тыныс шығарудағы көкеттің маңызы. Ауа жүретін жолдардағы қысымның өзгеруі.",
+    "description": "Қысқа мерзімді сабақ жоспары",
+    "keywords": "Тыныс алу және тыныс шығару механизмі. Кеуде қуысының құрылысы. Тыныс алуға және тыныс шығаруға қатысатын бұлшықеттер. Тыныс алу және тыныс шығарудағы көкеттің маңызы. Ауа жүретін жолдардағы қысымның өзгеруі.",
+    "format": "DOCX",
+    "status": "active",
+    "url": "../materials/qmj-daf1c658ceaa4a878805f4de8d69882b.docx",
+    "lessonNumber": 13
+  },
+  {
+    "id": "a03fe66be7184791b142a9df0aef8111",
+    "subject": "biology",
+    "grade": 8,
+    "quarter": 2,
+    "track": "general",
+    "lessonId": "biology-8-general-q2-13",
+    "type": "test",
+    "title": "Тыныс алу және тыныс шығару механизмі. Кеуде қуысының құрылысы. Тыныс алуға және тыныс шығаруға қатысатын бұлшықеттер. Тыныс алу және тыныс шығарудағы көкеттің маңызы. Ауа жүретін жолдардағы қысымның өзгеруі.",
+    "description": "Классикалық тест",
+    "keywords": "Тыныс алу және тыныс шығару механизмі. Кеуде қуысының құрылысы. Тыныс алуға және тыныс шығаруға қатысатын бұлшықеттер. Тыныс алу және тыныс шығарудағы көкеттің маңызы. Ауа жүретін жолдардағы қысымның өзгеруі.",
+    "format": "HTML",
+    "status": "active",
+    "url": "../materials/biology-8-q2-test-a03fe66be7184791b142a9df0aef8111.html"
+  },
+  {
+    "id": "341b9207961a4c3f9910bcb81156b2f4",
+    "subject": "biology",
+    "grade": 8,
+    "quarter": 2,
+    "track": "general",
+    "lessonId": "biology-8-general-q2-13",
+    "type": "game",
+    "title": "Тыныс алу және тыныс шығару механизмі. Кеуде қуысының құрылысы. Тыныс алуға және тыныс шығаруға қатысатын бұлшықеттер. Тыныс алу және тыныс шығарудағы көкеттің маңызы. Ауа жүретін жолдардағы қысымның өзгеруі.",
+    "description": "Сәйкестендіру",
+    "keywords": "Тыныс алу және тыныс шығару механизмі. Кеуде қуысының құрылысы. Тыныс алуға және тыныс шығаруға қатысатын бұлшықеттер. Тыныс алу және тыныс шығарудағы көкеттің маңызы. Ауа жүретін жолдардағы қысымның өзгеруі.",
+    "format": "HTML",
+    "status": "active",
+    "url": "../materials/biology-8-q2-game-341b9207961a4c3f9910bcb81156b2f4.html"
   }
 ];

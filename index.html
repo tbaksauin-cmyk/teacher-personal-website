@@ -21,7 +21,84 @@
     <link rel="stylesheet" href="css/responsive.css">
     <link rel="stylesheet" href="css/themes.css">
     <link rel="stylesheet" href="css/subjects.css">
-</head>
+    <link rel="stylesheet" href="css/ustaz-signature.css">
+    <link rel="stylesheet" href="css/directions-editorial.css">
+<style id="card-hover-v4">.directions-grid .direction-card{background:linear-gradient(145deg,#49443d,#302d29)!important;color:#fff!important;border:1px solid #827052!important;transition:transform 160ms ease-out,box-shadow 160ms ease-out,background 160ms ease-out,border-color 160ms ease-out!important}.directions-grid .direction-card h3,.directions-grid .direction-card p{color:#fff!important}.directions-grid .direction-card:nth-child(3n+1){--glow:#86efac;--hover-bg:#35483e}.directions-grid .direction-card:nth-child(3n+2){--glow:#93c5fd;--hover-bg:#344654}.directions-grid .direction-card:nth-child(3n){--glow:#e9cb83;--hover-bg:#51432c}.directions-grid .direction-card:focus-visible{outline:3px solid var(--glow,#d4af37);outline-offset:3px}@media(hover:hover){.directions-grid .direction-card:hover{transform:translateY(-5px);background:var(--hover-bg,#51432c)!important;border-color:var(--glow,#d4af37)!important;box-shadow:0 8px 24px #0003}}@media(prefers-reduced-motion:reduce){.directions-grid .direction-card{transition:none!important;transform:none!important}}</style>
+<style id="ustaz-header-v5">
+.site-header{position:sticky;top:0;background:#26221f;color:#faf5eb;border-bottom:1px solid #b99a54;box-shadow:0 5px 22px #0002;overflow:visible}
+@supports(backdrop-filter:blur(14px)){.site-header{background:rgba(38,34,31,.94);backdrop-filter:blur(14px)}}
+.site-header .container{max-width:1600px;padding-inline:clamp(16px,4vw,64px)}
+.site-header .header-inner{min-height:88px;gap:16px}
+.site-header .brand-icon{width:60px;height:60px;color:#e8c779}
+.site-header .brand-text strong{font-size:clamp(26px,2.6vw,38px);color:#e8c779}
+.site-header .brand-text span{font-size:14px;color:#eee3ce}
+.site-header .icon-button:not([hidden]){min-width:48px;min-height:48px;color:#e8c779;border-color:#9c824c}
+.site-header .nav-inner{gap:8px;padding-block:7px}
+.site-header .nav-link,.site-header .nav-group>summary{font-size:17px;min-height:48px;gap:9px;padding:9px 14px;color:#faf5eb;border-radius:8px;transition:background-color 160ms ease-out,color 160ms ease-out,transform 160ms ease-out}
+.site-header .nav-symbol{flex:none;color:#e8c779;width:24px;height:24px}
+.site-header .nav-group[open]>summary,.site-header .nav-link.active{background:#55452e;color:#ffe3a0}
+.site-header .dropdown-menu{background:#302a24;color:#faf5eb;border:1px solid #9c824c;box-shadow:0 12px 30px #0005}
+.site-header .dropdown-menu a{color:#faf5eb;font-size:16px;min-height:44px;border-radius:6px}
+.site-header .nav-group[open] .dropdown-menu{animation:ustaz-menu-in 180ms cubic-bezier(.23,1,.32,1) both}
+@keyframes ustaz-menu-in{from{opacity:0;transform:translateY(-5px)}to{opacity:1;transform:translateY(0)}}
+.site-header :is(a,button,summary):focus-visible{outline:2px solid #ffe3a0;outline-offset:3px}
+@media(hover:hover){.site-header :is(.nav-link,.nav-group>summary,.dropdown-menu a,.icon-button):hover{background:#55452e;color:#ffe3a0}}
+@media(max-width:767px){.site-header .header-inner{min-height:76px;gap:8px}.site-header .brand-icon{width:40px;height:40px}.site-header .brand-text strong{font-size:24px}.site-header .brand-text span{font-size:11px}.site-header .header-actions{gap:5px}.site-header .icon-button:not([hidden]){min-width:44px;min-height:44px}.site-header .main-navigation{max-height:65vh;overflow:auto}.site-header .nav-link,.site-header .nav-group>summary{justify-content:flex-start}.site-header .dropdown-menu{max-width:100%;width:100%}}
+@media(prefers-reduced-motion:reduce){.site-header *{animation:none!important;transition:none!important}}
+</style>
+<style id="ustaz-orbit-v6">
+#home .hero-visual{isolation:isolate;position:relative;overflow:visible;padding:24px;}
+#home .hero-visual::before,#home .hero-visual::after{content:none}
+#home .hero-visual .portrait-orbits{position:absolute;inset:-3%;width:106%;height:106%;z-index:-1;pointer-events:none;overflow:visible;filter:drop-shadow(0 0 5px #d4af3755)}
+#home .author-photo{position:relative;z-index:1;margin:auto;object-fit:contain;clip-path:none;mask:none;border-radius:12px;box-shadow:0 12px 36px #0004;}
+.site-header :is(.nav-link,summary,.dropdown-menu a,.icon-button),#home .hero-actions a{transition:background-color 160ms ease-out,color 160ms ease-out,box-shadow 160ms ease-out,transform 160ms ease-out}
+@media(hover:hover){.site-header :is(.nav-link,summary,.dropdown-menu a,.icon-button):hover,#home .hero-actions a:hover{background:#68502a;color:#fff3ce;box-shadow:inset 0 0 0 1px #e8c779}}
+.site-header :is(.nav-link,summary,.dropdown-menu a,.icon-button):active,#home .hero-actions a:active{background:#d4af37!important;color:#1c1917!important;transform:scale(.97)}
+.site-header :is(.nav-link,summary,.dropdown-menu a,.icon-button).ustaz-selected,.site-header .nav-group[open]>summary{background:#69522e;color:#fff3ce;box-shadow:inset 0 -2px #e8c779}
+.site-header .ustaz-selected .nav-symbol{color:#ffe3a0}
+@media(max-width:600px){#home .hero-visual{padding:18px}#home .hero-visual .portrait-orbits{inset:0;width:100%;height:100%}}
+@media(prefers-reduced-motion:reduce){.site-header *,#home .hero-actions a{transition:none!important;transform:none!important}}
+</style>
+<style id="ustaz-science-v7">
+#home .hero-visual{padding:clamp(24px,3vw,48px);}
+#home .hero-visual .scientific-gold{inset:-2%;width:104%;height:104%;filter:drop-shadow(0 0 6px #d4af3770);}
+#home .author-photo{border:1px solid #e8c779;box-shadow:0 0 0 5px #d4af371c,0 12px 36px #0005;}
+.site-header #main-navigation .nav-link,.site-header #main-navigation .nav-group>summary{background:transparent!important;color:#faf5eb!important;box-shadow:none!important;}
+.site-header #main-navigation .ustaz-current{background:#69522e!important;color:#fff3ce!important;box-shadow:inset 0 -2px #e8c779!important;}
+@media(hover:hover){.site-header #main-navigation :is(.nav-link,summary):not(.ustaz-current):hover{color:#ffe3a0!important;text-decoration:underline;text-underline-offset:5px;}}
+@media(max-width:600px){#home .hero-visual{padding:22px;}}
+</style>
+<style id="ustaz-refine-v8">
+.site-header #main-navigation :is(a.nav-link,details.nav-group>summary).ustaz-current,
+.site-header #main-navigation details.nav-group[open]>summary{background:#e8c779!important;color:#211b13!important;box-shadow:inset 0 0 0 1px #ffe8b0!important;text-decoration:none!important}
+.site-header #main-navigation :is(a.nav-link,details.nav-group>summary).ustaz-current .nav-symbol,.site-header #main-navigation details.nav-group[open]>summary .nav-symbol{color:#211b13!important}
+.site-header #main-navigation .dropdown-menu a:hover,.site-header #main-navigation .dropdown-menu a:focus-visible{background:#e8c779!important;color:#211b13!important}
+#home .hero-visual .portrait-orbits{display:none!important}
+#home .hero-visual{padding:clamp(12px,2vw,30px);}
+#home .hero-visual::before{content:"";position:absolute;inset:5%;border:1px solid #d4af3770;border-radius:14px;transform:translate(10px,-10px);z-index:-1;pointer-events:none;background:none}
+#home .hero-visual::after{content:"";position:absolute;inset:2%;background:linear-gradient(135deg,#e8c77930,transparent 35%,transparent 65%,#d4af3720);border-radius:16px;z-index:-2;pointer-events:none;transform:none}
+#home .author-photo{object-fit:contain;clip-path:none;mask:none;border-radius:10px;box-shadow:0 0 0 4px #d4af3718,0 18px 45px #0005;filter:none}
+</style>
+<style id="ustaz-brand-v9">
+.site-header .brand .ustaz-brand-logo{display:block;width:auto;height:clamp(94px,9vw,142px);max-width:100%;object-fit:contain;flex-shrink:1}
+.site-header .header-inner{min-height:0;padding-block:8px}
+.site-header .brand{min-width:0;max-width:65%;flex-shrink:1}
+@media(max-width:767px){.site-header .brand .ustaz-brand-logo{height:82px;width:100%;object-fit:contain;object-position:left center}.site-header .brand{max-width:calc(100% - 145px)}}
+</style>
+<link rel="icon" type="image/webp" href="images/ustaz-brand-09.webp">
+<style id="ustaz-brand-v10">
+.site-header .header-inner .brand{display:flex;align-items:center;gap:clamp(12px,2vw,28px);max-width:80%;text-decoration:none;min-width:0}
+.site-header .brand .ustaz-brand-logo{width:auto;height:clamp(90px,8vw,126px);flex:none;filter:drop-shadow(0 0 8px #d4af3733);transition:filter 180ms ease}
+.site-header .brand:hover .ustaz-brand-logo{filter:drop-shadow(0 0 13px #d4af3766)}
+.ustaz-brand-wordmark{display:flex;flex-direction:column;gap:4px;min-width:0;text-align:left;color:#f4e7cb}
+.ustaz-brand-wordmark strong{font-family:Georgia,serif;font-size:clamp(24px,3vw,44px);line-height:1.12;color:#e8c779;letter-spacing:.035em}
+.ustaz-brand-wordmark span{font-size:clamp(13px,1.3vw,18px);font-weight:600;color:#e8c779}
+.ustaz-brand-wordmark small{font-size:12px;line-height:1.5;color:#f4e7cb}
+@media(max-width:767px){.site-header .header-inner .brand{max-width:calc(100% - 145px);gap:8px}.site-header .brand .ustaz-brand-logo{width:auto;height:64px;max-width:100%}.ustaz-brand-wordmark strong{font-size:18px}.ustaz-brand-wordmark span,.ustaz-brand-wordmark small{display:none}}
+@media(max-width:480px){.ustaz-brand-wordmark{display:none}}
+@media(prefers-reduced-motion:reduce){.site-header .brand .ustaz-brand-logo{transition:none}}
+</style>
+<style id="audit-text-11">p{text-wrap:pretty;}</style><style id="home-material-v1">.home-material-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}.home-material-card{background:var(--mc);color:#fff;padding:22px;border:1px solid #ffffff35;border-radius:14px;display:flex;flex-direction:column;gap:10px;transition:transform .2s,box-shadow .2s}.home-material-card h3,.home-material-card p{color:#fff!important;margin:0}.home-material-card svg{color:#f2d48b}.home-material-card div{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}.home-material-card a{color:#fff!important;border:1px solid #ffffff80;padding:8px 12px;border-radius:7px;text-decoration:none}.home-material-card a:hover,.home-material-card a:focus-visible{background:#fff;color:#222!important}@media(hover:hover){.home-material-card:hover{transform:translateY(-4px);box-shadow:0 10px 24px #0003}}@media(prefers-reduced-motion:reduce){.home-material-card{transition:none;transform:none!important}}</style></head>
 
 <body>
 
@@ -37,28 +114,7 @@
 
     <div class="container header-inner">
 
-        <a href="#home" class="brand" aria-label="Ұстаз әлемі — басты бет">
-
-            <svg class="brand-icon"
-                 width="48" height="48"
-                 viewBox="0 0 24 24"
-                 fill="none"
-                 stroke="currentColor"
-                 stroke-width="1.5"
-                 aria-hidden="true">
-
-                <path d="M2 10L12 4L22 10L12 16L2 10Z"/>
-                <path d="M6 12V17C9 20 15 20 18 17V12"/>
-                <path d="M22 10V17"/>
-
-            </svg>
-
-            <div class="brand-text">
-                <strong>ҰСТАЗ ӘЛЕМІ</strong>
-                <span>Білім • Ғылым • Технология</span>
-            </div>
-
-        </a>
+        <a href="#home" class="brand" aria-label="Ұстаз әлемі — басты бет"><img class="ustaz-brand-logo" src="images/ustaz-brand-09.webp" alt="ҰСТАЗ ӘЛЕМІ — Білім, ғылым, технология" width="640" height="560"><span class="ustaz-brand-wordmark" aria-hidden="true"><strong>ҰСТАЗ ӘЛЕМІ</strong><span>Авторлық білім беру порталы</span><small>Білім • Ғылым • Технология • Шығармашылық</small></span></a>
 
         <div class="header-actions">
 
@@ -129,10 +185,10 @@
 
         <div class="container nav-inner">
 
-            <a href="#home" class="nav-link">Басты бет</a>
+            <a href="#home" class="nav-link"><svg class="nav-symbol" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10 12 3l9 7v10h-6v-7H9v7H3z"/></svg>Басты бет</a>
 
             <details class="nav-group">
-                <summary>Білім</summary>
+                <summary><svg class="nav-symbol" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5q5-2 9 2q4-4 9-2v14q-5-2-9 2q-4-4-9-2z M12 7v14"/></svg>Білім</summary>
                 <div class="dropdown-menu">
                     <a href="#subjects">Пәндер әлемі</a>
                     <a href="#materials">Оқу материалдары</a>
@@ -143,10 +199,10 @@
                 </div>
             </details>
 
-            <a href="#science" class="nav-link">Ғылым</a>
+            <a href="#science" class="nav-link"><svg class="nav-symbol" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6 M10 3v7l-6 10h16l-6-10V3 M7 15h10"/></svg>Ғылым</a>
 
             <details class="nav-group">
-                <summary>Технология</summary>
+                <summary><svg class="nav-symbol" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6h12v12H6z M9 1v5 M15 1v5 M9 18v5 M15 18v5 M1 9h5 M1 15h5 M18 9h5 M18 15h5"/></svg>Технология</summary>
                 <div class="dropdown-menu">
                     <a href="#ai">Жасанды интеллект</a>
                     <a href="#technology">Цифрлық технологиялар</a>
@@ -155,7 +211,7 @@
             </details>
 
             <details class="nav-group">
-                <summary>Әдістеме</summary>
+                <summary><svg class="nav-symbol" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h14v18H5z M8 8h8 M8 12h8 M8 16h5"/></svg>Әдістеме</summary>
                 <div class="dropdown-menu">
                     <a href="#methodology">Әдістемелік қор</a>
                     <a href="#teachers">Мұғалімдерге көмек</a>
@@ -163,7 +219,7 @@
             </details>
 
             <details class="nav-group">
-                <summary>Портфолио</summary>
+                <summary><svg class="nav-symbol" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 1 0 0 12 6 6 0 0 0 0-12 M8 14l-2 7 6-3 6 3-2-7"/></svg>Портфолио</summary>
                 <div class="dropdown-menu">
                     <a href="#about">Мен туралы</a>
                     <a href="#portfolio">Кәсіби портфолио</a>
@@ -172,7 +228,7 @@
             </details>
 
             <details class="nav-group">
-                <summary>Ақпарат</summary>
+                <summary><svg class="nav-symbol" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18 M12 11v6 M12 7v1"/></svg>Ақпарат</summary>
                 <div class="dropdown-menu">
                     <a href="#news">Жаңалықтар</a>
                     <a href="#links">Пайдалы сілтемелер</a>
@@ -241,9 +297,9 @@
 
             </div>
 
-            <div class="hero-visual">
+            <div class="hero-visual"><svg class="portrait-orbits scientific-gold" viewBox="0 0 500 620" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="#d4af37" stroke-width="1.6" opacity=".85"><polygon points="90.0,85.0 72.0,116.2 36.0,116.2 18.0,85.0 36.0,53.8 72.0,53.8"/><circle cx="90.0" cy="85.0" r="3" fill="#f5d78b"/><circle cx="36.0" cy="116.2" r="3" fill="#f5d78b"/><circle cx="36.0" cy="53.8" r="3" fill="#f5d78b"/><polygon points="130.0,147.0 112.0,178.2 76.0,178.2 58.0,147.0 76.0,115.8 112.0,115.8"/><circle cx="130.0" cy="147.0" r="3" fill="#f5d78b"/><circle cx="76.0" cy="178.2" r="3" fill="#f5d78b"/><circle cx="76.0" cy="115.8" r="3" fill="#f5d78b"/><polygon points="70.0,211.0 56.0,235.2 28.0,235.2 14.0,211.0 28.0,186.8 56.0,186.8"/><circle cx="70.0" cy="211.0" r="3" fill="#f5d78b"/><circle cx="28.0" cy="235.2" r="3" fill="#f5d78b"/><circle cx="28.0" cy="186.8" r="3" fill="#f5d78b"/><polygon points="477.0,78.0 461.0,105.7 429.0,105.7 413.0,78.0 429.0,50.3 461.0,50.3"/><circle cx="477.0" cy="78.0" r="3" fill="#f5d78b"/><circle cx="429.0" cy="105.7" r="3" fill="#f5d78b"/><circle cx="429.0" cy="50.3" r="3" fill="#f5d78b"/><polygon points="499.0,137.0 483.0,164.7 451.0,164.7 435.0,137.0 451.0,109.3 483.0,109.3"/><circle cx="499.0" cy="137.0" r="3" fill="#f5d78b"/><circle cx="451.0" cy="164.7" r="3" fill="#f5d78b"/><circle cx="451.0" cy="109.3" r="3" fill="#f5d78b"/><polygon points="483.0,490.0 465.0,521.2 429.0,521.2 411.0,490.0 429.0,458.8 465.0,458.8"/><circle cx="483.0" cy="490.0" r="3" fill="#f5d78b"/><circle cx="429.0" cy="521.2" r="3" fill="#f5d78b"/><circle cx="429.0" cy="458.8" r="3" fill="#f5d78b"/><polygon points="443.0,552.0 425.0,583.2 389.0,583.2 371.0,552.0 389.0,520.8 425.0,520.8"/><circle cx="443.0" cy="552.0" r="3" fill="#f5d78b"/><circle cx="389.0" cy="583.2" r="3" fill="#f5d78b"/><circle cx="389.0" cy="520.8" r="3" fill="#f5d78b"/><polygon points="99.0,535.0 82.0,564.4 48.0,564.4 31.0,535.0 48.0,505.6 82.0,505.6"/><circle cx="99.0" cy="535.0" r="3" fill="#f5d78b"/><circle cx="48.0" cy="564.4" r="3" fill="#f5d78b"/><circle cx="48.0" cy="505.6" r="3" fill="#f5d78b"/><polygon points="133.0,593.0 116.0,622.4 82.0,622.4 65.0,593.0 82.0,563.6 116.0,563.6"/><circle cx="133.0" cy="593.0" r="3" fill="#f5d78b"/><circle cx="82.0" cy="622.4" r="3" fill="#f5d78b"/><circle cx="82.0" cy="563.6" r="3" fill="#f5d78b"/><polygon points="272.0,24.0 261.0,43.1 239.0,43.1 228.0,24.0 239.0,4.9 261.0,4.9"/><circle cx="272.0" cy="24.0" r="3" fill="#f5d78b"/><circle cx="239.0" cy="43.1" r="3" fill="#f5d78b"/><circle cx="239.0" cy="4.9" r="3" fill="#f5d78b"/><polygon points="272.0,596.0 261.0,615.1 239.0,615.1 228.0,596.0 239.0,576.9 261.0,576.9"/><circle cx="272.0" cy="596.0" r="3" fill="#f5d78b"/><circle cx="239.0" cy="615.1" r="3" fill="#f5d78b"/><circle cx="239.0" cy="576.9" r="3" fill="#f5d78b"/></g><g stroke="#e8c779" stroke-width="1.2" fill="none" opacity=".7"><path d="M18 260L54 281L18 302M482 300L446 321L482 342M18 390L54 411L18 432M482 210L446 231L482 252"/></g></svg>
 
-                <img class="author-photo" src="images/author.webp" alt="Author portrait" width="900" height="1200" fetchpriority="high" decoding="async">
+                <img class="author-photo" src="images/author.webp" alt="Автордың кәсіби фотосуреті" width="900" height="1200" fetchpriority="high" decoding="async">
 
             </div>
 
@@ -270,62 +326,53 @@
             </div>
 
             <div class="directions-grid">
-
-                <a href="#subjects" class="direction-card">
-                    <span class="card-number">01</span>
-                    <h3>Білім беру</h3>
-                    <p>Пәндер және оқу материалдары.</p>
-                </a>
-
-                <a href="#science" class="direction-card">
-                    <span class="card-number">02</span>
-                    <h3>Ғылым әлемі</h3>
-                    <p>Зерттеулер, тәжірибелер және ғылыми деректер.</p>
-                </a>
-
-                <a href="#ai" class="direction-card">
-                    <span class="card-number">03</span>
-                    <h3>Жасанды интеллект</h3>
-                    <p>AI құралдары, промпттар және нұсқаулықтар.</p>
-                </a>
-
-                <a href="#technology" class="direction-card">
-                    <span class="card-number">04</span>
-                    <h3>Цифрлық технологиялар</h3>
-                    <p>Бағдарламалар және цифрлық дағдылар.</p>
-                </a>
-
-                <a href="#methodology" class="direction-card">
-                    <span class="card-number">05</span>
-                    <h3>Әдістемелік қор</h3>
-                    <p>Педагогикалық әдістер мен тәжірибелер.</p>
-                </a>
-
-                <a href="#library" class="direction-card">
-                    <span class="card-number">06</span>
-                    <h3>Электрондық кітапхана</h3>
-                    <p>Оқулықтар, кітаптар және ғылыми әдебиеттер.</p>
-                </a>
-
-                <a href="#videos" class="direction-card">
-                    <span class="card-number">07</span>
-                    <h3>Бейнематериалдар</h3>
-                    <p>Бейнесабақтар және бейненұсқаулықтар.</p>
-                </a>
-
-                <a href="#projects" class="direction-card">
-                    <span class="card-number">08</span>
-                    <h3>Авторлық жобалар</h3>
-                    <p>Білім беруге арналған цифрлық жобалар.</p>
-                </a>
-
-                <a href="#portfolio" class="direction-card">
-                    <span class="card-number">09</span>
-                    <h3>Портфолио</h3>
-                    <p>Кәсіби жетістіктер және авторлық жұмыстар.</p>
-                </a>
-
-            </div>
+<a class="direction-card" href="#subjects" style="--direction-accent:#86c6a2"><div aria-hidden="true" class="direction-art"><svg fill="none" viewbox="0 0 120 72" xmlns="http://www.w3.org/2000/svg"><g opacity=".25" stroke="currentColor"><circle cx="60" cy="36" r="32"></circle><ellipse cx="60" cy="36" rx="55" ry="19" transform="rotate(-20 60 36)"></ellipse><path d="M0 36H120M60 0V72" stroke-dasharray="2 5"></path></g><g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3" transform="translate(42 18) scale(1.5)"><path d="M3 5h7l2 2 2-2h7v14h-7l-2 2-2-2H3z M12 7v14"></path></g></svg></div>
+<span class="card-number">01</span>
+<h3>Білім беру</h3>
+<p>Пәндер және оқу материалдары.</p>
+</a>
+<a class="direction-card" href="#science" style="--direction-accent:#82b8d8"><div aria-hidden="true" class="direction-art"><svg fill="none" viewbox="0 0 120 72" xmlns="http://www.w3.org/2000/svg"><g opacity=".25" stroke="currentColor"><circle cx="60" cy="36" r="32"></circle><ellipse cx="60" cy="36" rx="55" ry="19" transform="rotate(-20 60 36)"></ellipse><path d="M0 36H120M60 0V72" stroke-dasharray="2 5"></path></g><g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3" transform="translate(42 18) scale(1.5)"><path d="M9 3h6 M10 3v7l-6 9q-1 2 2 2h12q3 0 2-2l-6-9V3 M7 15h10"></path></g></svg></div>
+<span class="card-number">02</span>
+<h3>Ғылым әлемі</h3>
+<p>Зерттеулер, тәжірибелер және ғылыми деректер.</p>
+</a>
+<a class="direction-card" href="#ai" style="--direction-accent:#d9b76e"><div aria-hidden="true" class="direction-art"><svg fill="none" viewbox="0 0 120 72" xmlns="http://www.w3.org/2000/svg"><g opacity=".25" stroke="currentColor"><circle cx="60" cy="36" r="32"></circle><ellipse cx="60" cy="36" rx="55" ry="19" transform="rotate(-20 60 36)"></ellipse><path d="M0 36H120M60 0V72" stroke-dasharray="2 5"></path></g><g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3" transform="translate(42 18) scale(1.5)"><path d="M12 3v18 M3 12h18 M5 5l14 14 M19 5L5 19 M8 8h8v8H8z"></path></g></svg></div>
+<span class="card-number">03</span>
+<h3>Жасанды интеллект</h3>
+<p>AI құралдары, промпттар және нұсқаулықтар.</p>
+</a>
+<a class="direction-card" href="#technology" style="--direction-accent:#a6b9ee"><div aria-hidden="true" class="direction-art"><svg fill="none" viewbox="0 0 120 72" xmlns="http://www.w3.org/2000/svg"><g opacity=".25" stroke="currentColor"><circle cx="60" cy="36" r="32"></circle><ellipse cx="60" cy="36" rx="55" ry="19" transform="rotate(-20 60 36)"></ellipse><path d="M0 36H120M60 0V72" stroke-dasharray="2 5"></path></g><g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3" transform="translate(42 18) scale(1.5)"><path d="M3 4h18v13H3z M8 21h8 M12 17v4"></path></g></svg></div>
+<span class="card-number">04</span>
+<h3>Цифрлық технологиялар</h3>
+<p>Бағдарламалар және цифрлық дағдылар.</p>
+</a>
+<a class="direction-card" href="#methodology" style="--direction-accent:#d5a98c"><div aria-hidden="true" class="direction-art"><svg fill="none" viewbox="0 0 120 72" xmlns="http://www.w3.org/2000/svg"><g opacity=".25" stroke="currentColor"><circle cx="60" cy="36" r="32"></circle><ellipse cx="60" cy="36" rx="55" ry="19" transform="rotate(-20 60 36)"></ellipse><path d="M0 36H120M60 0V72" stroke-dasharray="2 5"></path></g><g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3" transform="translate(42 18) scale(1.5)"><path d="M5 3h14v18H5z M8 8h8 M8 12h8 M8 16h5"></path></g></svg></div>
+<span class="card-number">05</span>
+<h3>Әдістемелік қор</h3>
+<p>Педагогикалық әдістер мен тәжірибелер.</p>
+</a>
+<a class="direction-card" href="#library" style="--direction-accent:#d8c28c"><div aria-hidden="true" class="direction-art"><svg fill="none" viewbox="0 0 120 72" xmlns="http://www.w3.org/2000/svg"><g opacity=".25" stroke="currentColor"><circle cx="60" cy="36" r="32"></circle><ellipse cx="60" cy="36" rx="55" ry="19" transform="rotate(-20 60 36)"></ellipse><path d="M0 36H120M60 0V72" stroke-dasharray="2 5"></path></g><g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3" transform="translate(42 18) scale(1.5)"><path d="M3 4h5v16H3z M10 4h5v16h-5z M17 5l4-1 3 15-4 1z"></path></g></svg></div>
+<span class="card-number">06</span>
+<h3>Электрондық кітапхана</h3>
+<p>Оқулықтар, кітаптар және ғылыми әдебиеттер.</p>
+</a>
+<a class="direction-card" href="#videos" style="--direction-accent:#b9a8e1"><div aria-hidden="true" class="direction-art"><svg fill="none" viewbox="0 0 120 72" xmlns="http://www.w3.org/2000/svg"><g opacity=".25" stroke="currentColor"><circle cx="60" cy="36" r="32"></circle><ellipse cx="60" cy="36" rx="55" ry="19" transform="rotate(-20 60 36)"></ellipse><path d="M0 36H120M60 0V72" stroke-dasharray="2 5"></path></g><g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3" transform="translate(42 18) scale(1.5)"><path d="M3 5h18v14H3z M10 9l5 3-5 3z"></path></g></svg></div>
+<span class="card-number">07</span>
+<h3>Бейнематериалдар</h3>
+<p>Бейнесабақтар және бейненұсқаулықтар.</p>
+</a>
+<a class="direction-card" href="#projects" style="--direction-accent:#91c9c4"><div aria-hidden="true" class="direction-art"><svg fill="none" viewbox="0 0 120 72" xmlns="http://www.w3.org/2000/svg"><g opacity=".25" stroke="currentColor"><circle cx="60" cy="36" r="32"></circle><ellipse cx="60" cy="36" rx="55" ry="19" transform="rotate(-20 60 36)"></ellipse><path d="M0 36H120M60 0V72" stroke-dasharray="2 5"></path></g><g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3" transform="translate(42 18) scale(1.5)"><path d="M3 7h18v14H3z M8 7V3h8v4 M3 12h18"></path></g></svg></div>
+<span class="card-number">08</span>
+<h3>Авторлық жобалар</h3>
+<p>Білім беруге арналған цифрлық жобалар.</p>
+</a>
+<a class="direction-card" href="#portfolio" style="--direction-accent:#e5c477"><div aria-hidden="true" class="direction-art"><svg fill="none" viewbox="0 0 120 72" xmlns="http://www.w3.org/2000/svg"><g opacity=".25" stroke="currentColor"><circle cx="60" cy="36" r="32"></circle><ellipse cx="60" cy="36" rx="55" ry="19" transform="rotate(-20 60 36)"></ellipse><path d="M0 36H120M60 0V72" stroke-dasharray="2 5"></path></g><g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3" transform="translate(42 18) scale(1.5)"><path d="M12 3l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"></path></g></svg></div>
+<span class="card-number">09</span>
+<h3>Портфолио</h3>
+<p>Кәсіби жетістіктер және авторлық жұмыстар.</p>
+</a>
+</div>
+<div class="direction-subjects"><a href="pages/biology.html"><img src="images/biology-cover.webp" alt="" width="1200" height="675" loading="lazy"><strong>Биология әлемі</strong><span>7–11-сыныптар →</span></a><a href="pages/chemistry.html"><img src="images/chemistry-cover.webp" alt="" width="1200" height="675" loading="lazy"><strong>Химия әлемі</strong><span>7–11-сыныптар →</span></a></div>
 
         </div>
 
@@ -532,56 +579,7 @@
 </section>
     <!-- 04. MATERIALS -->
 
-    <section id="materials" class="content-section">
-
-        <div class="container">
-
-            <div class="section-heading">
-                <p class="eyebrow">ОҚУ РЕСУРСТАРЫ</p>
-                <h2>Оқу материалдары</h2>
-            </div>
-
-            <div class="resource-grid">
-
-                <article class="resource-card">
-                    <h3>ҚМЖ</h3>
-                    <p>Қысқа мерзімді сабақ жоспарлары.</p>
-                </article>
-
-                <article class="resource-card">
-                    <h3>КТЖ</h3>
-                    <p>Күнтізбелік-тақырыптық жоспарлар.</p>
-                </article>
-
-                <article class="resource-card">
-                    <h3>Презентациялар</h3>
-                    <p>Сабаққа арналған PowerPoint материалдары.</p>
-                </article>
-
-                <article class="resource-card">
-                    <h3>БЖБ және ТЖБ</h3>
-                    <p>Жиынтық бағалау тапсырмалары.</p>
-                </article>
-
-                <article class="resource-card">
-                    <h3>Жұмыс парақтары</h3>
-                    <p>Оқушыларға арналған практикалық тапсырмалар.</p>
-                </article>
-
-                <article class="resource-card">
-                    <h3>Зертханалық жұмыстар</h3>
-                    <p>Тәжірибелер мен зерттеу тапсырмалары.</p>
-                </article>
-
-            </div>
-
-            <p class="empty-state">
-                Жүктеуге арналған файлдар әзірге жарияланған жоқ.
-            </p>
-
-        </div>
-
-    </section>
+    <section id="materials" class="content-section"><div class="container"><div class="section-heading"><p class="eyebrow">ОҚУ РЕСУРСТАРЫ</p><h2>Оқу материалдары</h2><p>Материал түрін және пәнді таңдаңыз.</p></div><div class="home-material-grid"><article class="home-material-card" style="--mc:#344d40"><svg aria-hidden="true" viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 3H15L19 7V21H6Z M9 12H16 M9 16H16"/></svg><h3>ҚМЖ</h3><p>Қысқа мерзімді сабақ жоспарлары.</p><div><a href="pages/biology.html?resource=0#learning-resources">Биология →</a><a href="pages/chemistry.html?resource=0#learning-resources">Химия →</a></div></article><article class="home-material-card" style="--mc:#344c60"><svg aria-hidden="true" viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 6H21V21H3Z M3 10H21 M7 3V8 M17 3V8"/></svg><h3>КТЖ</h3><p>Күнтізбелік-тақырыптық жоспарлар.</p><div><a href="pages/all-curriculum.html?subject=biology&grade=7">Биология →</a><a href="pages/all-curriculum.html?subject=chemistry&grade=7">Химия →</a></div></article><article class="home-material-card" style="--mc:#5c4b30"><svg aria-hidden="true" viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3H21V16H3Z M12 16V22 M7 22H17"/></svg><h3>Презентациялар</h3><p>Сабаққа арналған PowerPoint материалдары.</p><div><a href="pages/biology.html?resource=2#learning-resources">Биология →</a><a href="pages/chemistry.html?resource=2#learning-resources">Химия →</a></div></article><article class="home-material-card" style="--mc:#49425d"><svg aria-hidden="true" viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 5H19V22H5Z M8 14L11 17L16 11"/></svg><h3>БЖБ және ТЖБ</h3><p>Жиынтық бағалау тапсырмалары.</p><div><a href="pages/biology.html?resource=3#learning-resources">Биология →</a><a href="pages/chemistry.html?resource=3#learning-resources">Химия →</a></div></article><article class="home-material-card" style="--mc:#315451"><svg aria-hidden="true" viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 3H19V21H5Z M8 8H16 M8 12H16 M8 16H16"/></svg><h3>Жұмыс парақтары</h3><p>Оқушыларға арналған практикалық тапсырмалар.</p><div><a href="pages/biology.html#laboratory">Биология →</a><a href="pages/chemistry.html#laboratory">Химия →</a></div></article><article class="home-material-card" style="--mc:#60483b"><svg aria-hidden="true" viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 3H15 M10 3V10L4 20H20L14 10V3 M7 15H17"/></svg><h3>Зертханалық жұмыстар</h3><p>Тәжірибелер мен зерттеу тапсырмалары.</p><div><a href="pages/biology.html?resource=5#learning-resources">Биология →</a><a href="pages/chemistry.html?resource=5#learning-resources">Химия →</a></div></article></div></div></section>
 
     <!-- 05. SCIENCE -->
 
@@ -1021,5 +1019,7 @@
 <script src="js/animations.js" defer></script>
 <script src="js/main.js" defer></script>
 
+
+<script id="ustaz-selection-v7">(()=>{const nav=document.querySelector('#main-navigation');if(!nav)return;const groups=[...nav.querySelectorAll('details.nav-group')];function sync(){nav.querySelectorAll('.ustaz-current,.ustaz-selected').forEach(e=>e.classList.remove('ustaz-current','ustaz-selected'));const open=groups.find(g=>g.open);const a=[...nav.querySelectorAll('a')].find(e=>e.getAttribute('href')===(location.hash||'#home'));const target=open?open.querySelector('summary'):a?(a.closest('details')?.querySelector('summary')||a):null;target?.classList.add('ustaz-current');}groups.forEach(g=>g.addEventListener('toggle',sync));window.addEventListener('hashchange',sync);sync();})();</script>
 </body>
 </html>
